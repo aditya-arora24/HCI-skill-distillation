@@ -1,0 +1,11 @@
+# Not for a public repository: supervisors' materials and the paper PDF.
+# If the repository is made private and the supervisors agree, these lines can be removed.
+materials/*
+!materials/README.md
+paper/*.pdf
+
+# System files
+.DS_Store
+*.tmp
+.env
+__pycache__/
