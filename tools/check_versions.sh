@@ -2,7 +2,7 @@
 # Checks that the final evidence record and the skill state the same paper version
 # and contain no ACM-style page numbers (410-422). History files are not checked.
 cd "$(dirname "$0")/.."
-FILES="evidence/schemmer2023_checked.md skills/appropriate-reliance-protocol/SKILL.md skills/appropriate-reliance-protocol/references/evidence.md"
+FILES="2-evidence/evidence-record.md 3-skill/appropriate-reliance-protocol/SKILL.md 3-skill/appropriate-reliance-protocol/references/evidence.md"
 fail=0
 for f in $FILES; do
   grep -q "arXiv v3" "$f" || { echo "MISSING version statement: $f"; fail=1; }
