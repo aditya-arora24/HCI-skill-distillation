@@ -4,3 +4,6 @@ materials/*
 1-paper/*.pdf
 
 .DS_Store
+
+# Check-in 2 papers: kept on this computer only
+papers/**/*.pdf

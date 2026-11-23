@@ -31,3 +31,9 @@ From Claude, labelled "Added" or "General practice" in the skill: the expected-c
 - Skill: draft v0.1 and a duplicate copy of v0.3. Kept: `3-skill/ai-draft_v0.2.md`, the AI draft the current skill was corrected from.
 - Runs: separate prompt/output/notes files (now merged into one file per run); logs of the evidence merge, record edits and skill drafts (summarised above); unused prompt templates (standard extraction, skill draft). The critical-thinking run was done later, in `6-critical-thinking/`.
 - Notes: raw reading notes (now an appendix in `5-notes/reading-notes.md`); skill-structure notes (now an appendix in `5-notes/exploration-note.md`); the early project plan.
+
+## Check-in 2 setup (23 November 2026, Claude)
+
+- Chose the extraction corpus from `instruction_Nov2.md` section 8 (Schemmer plus the seven listed papers), after Aditya decided to follow the supervisors' list.
+- Built the holdout pool from `dissertation.bib` (titles and venues only) and ran the random draw (seed 20261123). Record in `papers/README.md`.
+- Wrote `papers/corpus.csv`, `papers/README.md`, `papers/holdout/README.md`, `tools/download_papers.sh`, `check-in-2/plan.md` and the README stubs in `extractions/`, `taxonomy/`, `validation/`, `cost/`. Added `papers/**/*.pdf` to `.gitignore`.
