@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check-in 2 slides</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain research update for two supervisors; calm, factual, no decoration.
+   IDEA: a printed lab notebook page per slide: one claim as title, one exhibit, a few facts.
+   PICTURE: slide 4's score comparison is the exhibit; others use simple rows and tables.
+   COLOUR and TYPE: warm off-white, charcoal ink, 1px light rules, pale blue for "with taxonomy"; Newsreader titles, Geist text.
+   LAYOUT: one slide per screen, sideways snap scroller, title top left, exhibit below, footer with slide number. */
+:root{color-scheme:light dark;
+--bg:light-dark(#FBFBFA,#191918);--card:light-dark(#FFFFFF,#20201f);--ink:light-dark(#2F3437,#ECEBE8);--mute:light-dark(#787774,#A3A29E);
+--rule:light-dark(#EAEAEA,#33332f);--blue:light-dark(#1F6C9F,#7DB8E3);--blueBg:light-dark(#E1F3FE,#1b3444);--grey:light-dark(#B9B7B1,#6c6b66);
+--greenBg:light-dark(#EDF3EC,#1f3222);--green:light-dark(#346538,#9BC79F);--yellowBg:light-dark(#FBF3DB,#3a3020);--yellow:light-dark(#956400,#E0BC6A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Geist','Helvetica Neue',Arial,sans-serif;overflow:hidden}
+.deck{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;scroll-snap-align:start;display:flex;align-items:center;justify-content:center;padding:clamp(16px,3vw,40px)}
+.page{width:min(1180px,100%);max-height:100%;overflow:auto;display:flex;flex-direction:column;gap:clamp(14px,2vw,26px);padding:clamp(20px,3.5vw,52px);background:var(--card);border:1px solid var(--rule);border-radius:10px}
+h1,h2{font-family:'Newsreader',Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.2vw,50px)}h2{font-size:clamp(26px,3.3vw,40px)}
+p{margin:0;max-width:68ch}.mute{color:var(--mute)}
+.lead{font-size:clamp(16px,1.6vw,19px)}
+.grid{display:grid;gap:16px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.box{border:1px solid var(--rule);border-radius:8px;padding:clamp(16px,2vw,24px)}
+.box h3{margin:0 0 8px;font-size:15px;font-weight:600}
+.box ul{margin:0;padding-left:18px}.box li{margin:2px 0}
+.big{font-family:'Newsreader',Georgia,serif;font-size:clamp(40px,6vw,72px);line-height:1;letter-spacing:-.03em}
+.tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:9999px;background:var(--blueBg);color:var(--blue)}
+.tag.g{background:var(--greenBg);color:var(--green)}.tag.y{background:var(--yellowBg);color:var(--yellow)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:500;color:var(--mute)}
+td.id{font-family:'Geist Mono',monospace;white-space:nowrap;width:3.5em}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;counter-reset:s}
+.flow .box{position:relative}
+.flow .n{font-family:'Newsreader',Georgia,serif;font-size:34px;line-height:1}
+.dumb{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:minmax(110px,180px) 1fr;align-items:center;gap:14px}
+.track{position:relative;height:28px;border-left:1px solid var(--rule);border-right:1px solid var(--rule)}
+.track .seg{position:absolute;top:13px;height:2px;background:var(--grey)}
+.track .dot{position:absolute;top:7px;width:14px;height:14px;margin-left:-7px;border-radius:50%}
+.track .v{position:absolute;top:4px;font-size:13px;white-space:nowrap}
+.axis{display:flex;justify-content:space-between;margin-left:calc(min(180px,30%) + 14px);font-size:12px;color:var(--mute)}
+.key{display:flex;gap:18px;font-size:13px;color:var(--mute);flex-wrap:wrap}
+.key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+footer{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:var(--mute);border-top:1px solid var(--rule);padding-top:12px;margin-top:auto}
+.nav{position:fixed;right:18px;bottom:16px;display:flex;gap:8px}
+.nav button{min-width:44px;min-height:44px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:6px;font:500 15px 'Geist',sans-serif;cursor:pointer}
+.nav button:hover{background:var(--bg)}.nav button:active{transform:scale(.98)}
+.nav button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.slide .page>*{opacity:0;transform:translateY(12px);transition:opacity .6s cubic-bezier(.16,1,.3,1),transform .6s cubic-bezier(.16,1,.3,1)}
+.slide.on .page>*{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.slide .page>*{opacity:1;transform:none;transition:none}}
+@media(max-width:600px){.row{grid-template-columns:1fr}.axis{margin-left:0}body{font-size:15px}}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<section class="slide" id="s1"><div class="page">
+  <p class="mute">Check-in 2 · Aditya Arora · 26 November 2026</p>
+  <h1>Can knowledge distilled from papers help an AI design better studies?</h1>
+  <div class="grid two">
+    <div class="box"><h3>Check-in 1</h3><p>One paper (Schemmer et al. 2023) became one skill. It captured that paper well, but could not show that the knowledge carries over to new research questions.</p></div>
+    <div class="box"><h3>Check-in 2</h3><p>Eight papers became one taxonomy of design decisions. An AI agent then designed studies for two unseen papers, with and without it.</p></div>
+  </div>
+  <div class="grid two" style="align-items:end">
+    <div><div class="big">16.6 → 19.4</div><p class="mute">Mean design score out of 20, without and with the taxonomy (two blind Claude scorers). GPT as scorer: 17.2 → 19.0.</p></div>
+    <p class="lead">Scope: experimental study design in human-AI decision making. Not literature review, not a retrieval system yet.</p>
+  </div>
+  <footer><span>Objective</span><span>1 / 5</span></footer>
+</div></section>
+
+<section class="slide" id="s2"><div class="page">
+  <h2>Ten papers: eight to learn from, two kept unseen</h2>
+  <div class="grid two">
+    <table aria-label="Extraction papers"><thead><tr><th>ID</th><th>Extraction papers</th></tr></thead><tbody>
+      <tr><td class="id">P01</td><td>Schemmer et al. 2023, appropriate reliance (IUI)</td></tr>
+      <tr><td class="id">P02</td><td>Zhang, Liao &amp; Bellamy 2020, confidence and explanation (FAT*)</td></tr>
+      <tr><td class="id">P03</td><td>Buçinca et al. 2021, cognitive forcing (CSCW)</td></tr>
+      <tr><td class="id">P04</td><td>Bansal et al. 2021, complementary performance (CHI)</td></tr>
+      <tr><td class="id">P05</td><td>Vasconcelos et al. 2023, verification effort (CSCW)</td></tr>
+      <tr><td class="id">P06</td><td>Zhang et al. 2024, easy vs hard decisions (MuC)</td></tr>
+      <tr><td class="id">P07</td><td>He, Kuiper &amp; Gadiraju 2023, knowing about knowing (CHI)</td></tr>
+      <tr><td class="id">P08</td><td>Ma et al. 2025, human-AI deliberation (CHI)</td></tr>
+    </tbody></table>
+    <div class="grid" style="align-content:start">
+      <table aria-label="Holdout papers"><thead><tr><th>ID</th><th>Holdout papers</th></tr></thead><tbody>
+        <tr><td class="id">V01</td><td>Chen et al. 2023, intuition and reliance (CSCW)</td></tr>
+        <tr><td class="id">V02</td><td>Salimzadeh, He &amp; Gadiraju 2024, uncertainty (CHI)</td></tr>
+      </tbody></table>
+      <div class="box"><ul>
+        <li>P02–P08 are the papers listed in your instructions, section 8.</li>
+        <li>Holdouts drawn at random from the bibliography (2023 or later, seed recorded), before any extraction.</li>
+        <li>Holdouts not opened until the taxonomy was frozen.</li>
+      </ul></div>
+    </div>
+  </div>
+  <footer><span>Papers</span><span>2 / 5</span></footer>
+</div></section>
+
+<section class="slide" id="s3"><div class="page">
+  <h2>From eight extractions to 43 design decisions</h2>
+  <div class="flow">
+    <div class="box"><div class="n">8</div><p>papers, one fresh helper each, same prompt and schema</p></div>
+    <div class="box"><div class="n">~110</div><p>rows per paper, each with page number and status</p></div>
+    <div class="box"><div class="n">43</div><p>taxonomy entries in 7 categories, merged one paper at a time</p></div>
+    <div class="box"><div class="n">866</div><p>evidence rows cited; all checked to exist</p></div>
+  </div>
+  <div class="grid two">
+    <div class="box"><h3>Each entry holds</h3><p>The decision, the options papers chose and in what context, when each applies, cautions, links to other decisions, agreement across papers, evidence.</p></div>
+    <div class="box"><h3>It keeps disagreements</h3><p>Explanations raised reliance on correct AI advice in P01, but not in P07, which used the same setup and measures. The taxonomy records both, with their contexts.</p></div>
+  </div>
+  <p class="mute">Frozen with file hashes before the holdouts were opened. A short skill tells the agent how to look entries up and cite them.</p>
+  <footer><span>Extraction and taxonomy</span><span>3 / 5</span></footer>
+</div></section>
+
+<section class="slide" id="s4"><div class="page">
+  <h2>With the taxonomy, designs scored higher in all four comparisons</h2>
+  <div class="key"><span><i style="background:var(--grey)"></i>Without taxonomy</span><span><i style="background:var(--blue)"></i>With taxonomy</span><span>Mean of 3 designs, score out of 20</span></div>
+  <div class="dumb" id="dumb" aria-label="Scores with and without the taxonomy"></div>
+  <div class="axis" aria-hidden="true"><span>14</span><span>16</span><span>18</span><span>20</span></div>
+  <div class="grid two">
+    <div class="box"><h3>What the taxonomy fixed</h3><ul>
+      <li>V01: two baselines recorded reasoning after the AI advice; taxonomy designs recorded it before.</li>
+      <li>V02: two baselines changed the number of options with complexity, a confound.</li>
+    </ul></div>
+    <div class="box"><h3>How it was scored</h3><p>Ten criteria, 0 to 2 each. Designs blinded and shuffled. Two Claude scorers agreed on 88% of ratings; GPT correlated with them at r = 0.84.</p></div>
+  </div>
+  <footer><span>Validation</span><span>4 / 5</span></footer>
+</div></section>
+
+<section class="slide" id="s5"><div class="page">
+  <h2>It works at this size, but merging will not scale as built</h2>
+  <div class="grid three">
+    <div class="box"><span class="tag">Cost</span><ul style="margin-top:10px">
+      <li>Extraction: about $0.60 per paper at API prices.</li>
+      <li>Each merge reads the whole taxonomy: 95k tokens for the first paper, 248k for the eighth.</li>
+      <li>At 100 papers the last merge would need about 2 million tokens.</li>
+    </ul></div>
+    <div class="box"><span class="tag y">Limitations</span><ul style="margin-top:10px">
+      <li>The model already knows this literature, including V02.</li>
+      <li>AI scored AI; GPT's gap on V01 was only 0.7.</li>
+      <li>Two holdouts; taxonomy designs hit the ceiling.</li>
+    </ul></div>
+    <div class="box"><span class="tag g">Next</span><ul style="margin-top:10px">
+      <li>Holdouts published after the model's cutoff.</li>
+      <li>You score a sample of designs blind.</li>
+      <li>Retrieval: merge each paper only into the entries it touches.</li>
+    </ul></div>
+  </div>
+  <p class="lead">Question for you: would you score some designs, and should the next round widen the domain or go deeper?</p>
+  <footer><span>Cost, limits, next steps</span><span>5 / 5</span></footer>
+</div></section>
+
+</main>
+<div class="nav"><button id="prev" aria-label="Previous slide">&larr;</button><button id="next" aria-label="Next slide">&rarr;</button></div>
+<script>
+{
+  const rows = [
+    {label:'V01 · Claude scorers', a:16.5, b:19.33},
+    {label:'V01 · GPT', a:17.67, b:18.33},
+    {label:'V02 · Claude scorers', a:16.67, b:19.5},
+    {label:'V02 · GPT', a:16.67, b:19.67}
+  ];
+  const pos = v => ((v - 14) / 6 * 100).toFixed(2) + '%';
+  document.getElementById('dumb').innerHTML = rows.map(r => `<div class="row"><span>${r.label}</span><div class="track">
+    <div class="seg" style="left:${pos(r.a)};width:calc(${pos(r.b)} - ${pos(r.a)})"></div>
+    <span class="v mute" style="right:calc(100% - ${pos(r.a)} + 14px)">${r.a.toFixed(1)}</span>
+    <div class="dot" style="left:${pos(r.a)};background:var(--grey)" title="Without taxonomy: ${r.a.toFixed(1)}"></div>
+    <div class="dot" style="left:${pos(r.b)};background:var(--blue)" title="With taxonomy: ${r.b.toFixed(1)}"></div>
+    <span class="v" style="left:calc(${pos(r.b)} + 14px)">${r.b.toFixed(1)}</span></div></div>`).join('');
+  const deck = document.getElementById('deck');
+  const slides = [...document.querySelectorAll('.slide')];
+  const current = () => Math.round(deck.scrollLeft / deck.clientWidth);
+  const go = i => slides[Math.max(0, Math.min(slides.length - 1, i))].scrollIntoView({behavior:'smooth', inline:'start'});
+  document.getElementById('prev').addEventListener('click', () => go(current() - 1));
+  document.getElementById('next').addEventListener('click', () => go(current() + 1));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); go(current() + 1); }
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(current() - 1); }
+  });
+  const seen = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) x.target.classList.add('on'); }), {root: deck, threshold: 0.5});
+  slides.forEach(s => seen.observe(s));
+}
+</script>
+</body>
+</html>

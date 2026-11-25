@@ -26,15 +26,15 @@ See `papers/README.md` and `papers/corpus.csv`.
 
 - [x] Admin: report and repo shared, WhatsApp group, shared notes document, supervisors messaged
 - [x] Corpus chosen and holdouts drawn (`papers/README.md`)
-- [ ] Download papers: `./tools/download_papers.sh`
-- [ ] Scope page (one page, in `check-in-2/scope.md`)
-- [ ] Extraction schema and prompt (`extractions/schema.md`, `extractions/prompt.md`)
+- [x] Download papers: `./tools/download_papers.sh`
+- [x] Scope page (`check-in-2/scope.md`)
+- [x] Extraction schema and prompt (`extractions/schema.md`, `extractions/prompt.md`, prompts built in `extractions/prompts/`)
 - [ ] Test the prompt on P01 and compare with `2-evidence/evidence-record.md`; adjust if it misses things
 
 ## Tuesday 24 November
 
-- [ ] Extract P02–P08 with the same prompt and schema; one file per paper in `extractions/`
-- [ ] Verify each extraction against its PDF; every item has a page, a status (Reported / Inferred / Not reported) and the conditions under which it applies
+- [x] Extract P02–P08 with the same prompt and schema (raw outputs in `extractions/raw/`)
+- [x] Verify each extraction against its PDF (independent AI review, `extractions/verification/`)
 - [ ] Follow the supervisors' per-paper notes in `corpus.csv`
 - [ ] Decide extraction unit for multi-study papers (per study, as the supervisors suggest for P02 and P05) and apply it consistently
 - [ ] Cost run on one paper through the API: tokens and cost per stage, PDF vs HTML version of the same paper; record which papers have an HTML version (`cost/`)

@@ -7,3 +7,11 @@ materials/*
 
 # Check-in 2 papers: kept on this computer only
 papers/**/*.pdf
+
+# Packaging leftovers
+*.tar.bak
+__pycache__/
+
+# Full-text conversions of the papers: kept on this computer only
+papers/formats/
+papers/html/

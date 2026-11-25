@@ -1,0 +1,390 @@
+# Taxonomy change log
+
+## Merge 1: P01 (Schemmer et al. 2023, Appropriate Reliance on AI Advice)
+
+- **Paper added:** P01. Taxonomy created from this paper alone.
+- **Entries added (32):**
+  - C1 (3): T-C1-01, T-C1-02, T-C1-03
+  - C2 (5): T-C2-01, T-C2-02, T-C2-03, T-C2-04, T-C2-05
+  - C3 (3): T-C3-01, T-C3-02, T-C3-03
+  - C4 (4): T-C4-01, T-C4-02, T-C4-03, T-C4-04
+  - C5 (9): T-C5-01 to T-C5-09
+  - C6 (5): T-C6-01 to T-C6-05
+  - C7 (3): T-C7-01, T-C7-02, T-C7-03
+- **Entries changed:** None (first merge).
+- **Category changes:** None. The seven starting categories C1 to C7 were used as given.
+- **Placement choices:** The within-trial sequence (P01-3-05) is placed in C5 as T-C5-04 ("Recording an initial decision before AI advice"), with the between/within choice in T-C3-01 and the no-AI baseline in T-C3-02 linking to it. The side effects of the sequential setup are a separate C7 entry (T-C7-02). Section 9 reporting gaps got no entries; gaps that bear on design (trial order, unit of analysis, eligibility, bonus basis, sample size justification) are noted under Cautions.
+- **Conflicts found:** None across papers (one paper only). Internal inconsistencies in P01 are recorded under Cautions: exclusion reason (P01-4-04, in T-C4-03), direction of change in confidence (P01-7-05, in T-C5-07 and T-C6-04), "images" vs text reviews (P01-5-16, in T-C5-09), and the team-vs-human comparison (P01-7-06 vs P01-7-07, in T-C6-02).
+
+## Merge 2: P02 (Zhang, Liao, Bellamy 2020, Effect of Confidence and Explanation on Accuracy and Trust Calibration)
+
+- **Paper added:** P02. Two experiments kept separate as the supervisors' note asks: S1 (confidence score, 2x2x2 between-subject, N = 72) and S2 (Shapley-based local explanation, one new condition, N = 9, compared with two S1 groups).
+- **Entries added (4):**
+  - T-C2-06 Showing the AI's confidence for each prediction (P02 S1 manipulation; definition, frequency format, calibration check, drawbacks).
+  - T-C2-07 Setting human knowledge and performance relative to the AI (P02 comparable-performance design goal, chance column, partial-model knowledge advantage; P01 cited as contrast).
+  - T-C3-04 Showing the AI's prediction or asking for blind delegation (P02 S1 factor).
+  - T-C6-06 Testing trust calibration as an interaction with AI confidence level (P02 S1 and S2 analyses).
+- **Entries changed (29):**
+  - T-C1-01: renamed to "Framing the research aim around a reliance or trust-calibration construct"; added trust-calibration framing and behaviour-only measurement; Applies when, Cautions, Agreement (differ in framing, agree in aim), Evidence, Support (2) updated.
+  - T-C1-02: added directional hypotheses plus open RQs, and chained hypotheses (H2 rests on H1); cautions on H2, H3, H4 rejected; Agreement now differ; Support 2.
+  - T-C1-03: added AI-confidence-signalled errors as a focus; caution on aligned error boundaries; Agreement differ; Support 2.
+  - T-C2-01: added income prediction on the UCI Adult data set; caution on contrived task; Agreement agree/differ; Support 2.
+  - T-C2-02: added stratified sampling by AI confidence bin (40 trials, random order); Agreement agree on stratifying, differ on variable and count; Support 2.
+  - T-C2-03: added P02 model accuracies (84%/83% overall, 75% experienced) and calibration check; cautions on unnamed model type and 70/30 vs 20% test-set inconsistency; Agreement agree; Support 2.
+  - T-C2-04: added Shapley bar-chart explanation (S2); cautions on S2 null results, possible reasons and small non-concurrent sample; Agreement differ in outcomes; Support 2.
+  - T-C2-05: added profile table, confidence statement, choice-format final decision with automatic agreement, 10-second countdown, own website; Agreement agree/differ; Support 2.
+  - T-C3-01: added 2x2x2 factorial with within-participant confidence level (S1) and S2's reuse of S1 groups; caution on non-concurrent, non-randomised S2 comparison; Support 2.
+  - T-C3-02: added P02 baselines and treatments (no info, confidence, explanation, plus prediction and model-completeness factors); no no-AI condition now seen in both; Agreement agree; Support 2.
+  - T-C3-03: added P02 controls (same sampling and 75% accuracy, feedback in all conditions, random trial order, tailored instructions, no covariates); Agreement agree; Support 2.
+  - T-C4-01: added MTurk, consent and demographic reporting; S2 platform inferred; Agreement agree; Support 2.
+  - T-C4-02: added 9 per cell (S1) and N = 9 (S2) without justification; Agreement agree on no justification; Support 2.
+  - T-C4-03: added no checks plus per-trial countdown; Agreement differ; Support 2.
+  - T-C4-04: added $3 base with +5/−2 cent bonus on the final prediction; P01's bonus-basis gap noted as resolved in P02; Agreement agree/differ; Support 2.
+  - T-C5-01: added P02 procedure; Applies when split by trust measurement; Agreement agree/differ; Support 2.
+  - T-C5-02: added accuracy over training trials plus per-trial feedback, and telling participants what the model omits; Agreement differ; Support 2.
+  - T-C5-03: added 20 training trials and feedback throughout; Agreement differ; Support 2.
+  - T-C5-04: added sequential trial with choice format; P02 trial order randomised; P02 does not discuss side effects; Agreement agree/differ; Support 2.
+  - T-C5-05: added switch percentage, agreement percentage (definitions copied from P02) and confidence-level split; cautions on denominators and inclusion of automatic agreement; Agreement differ; Support 2.
+  - T-C5-06: added AI-assisted vs AI accuracy comparison by confidence level; caution on no team gain and aligned error boundaries; Agreement agree on no team gain, differ on reason; Support 2.
+  - T-C5-08: added behaviour-only trust measurement; caution on unmeasured mental model; Agreement differ; Support 2.
+  - T-C5-09: added three accuracies and AI-assisted minus AI accuracy; Agreement agree; Support 2.
+  - T-C6-01: added per-participant percentages per confidence level with inferred mixed ANOVA; Agreement agree/differ; Support 2 (Inferred).
+  - T-C6-02: added factorial ANOVAs (S1) and ANOVA plus Tukey HSD (S2); caution on no assumption checks; Agreement differ; Support 2.
+  - T-C6-05: added implied .05 threshold, Tukey HSD, no correction across S1 ANOVAs, ±1 SE error bars; Agreement differ; Support 2.
+  - T-C7-01: added moderate task with knowledge aids and aligned error boundaries; Agreement agree/differ in cause; Support 2.
+  - T-C7-02: Applies when, Cautions and Agreement updated to note P02 uses the setup without discussing side effects; P02-5-03 added to Evidence; Support stays 1 paper discussing it.
+  - T-C7-03: added P02's stated limits; Agreement agree; Support 2.
+- **Entries unchanged (3):** T-C5-07, T-C6-03, T-C6-04 (P02 measures no self-confidence, uses no SEM and tests no mediation).
+- **Header:** "Papers merged so far" now P01, P02; context paragraph rewritten to describe both papers and the S1/S2 split.
+- **Category changes:** None. P02's material fitted C1 to C7.
+- **Placement choices:** Confidence display placed in C2 (T-C2-06) as a material/interface element, with the manipulation itself referenced from T-C3-02. The partial-model manipulation (RQ2) placed in T-C2-07 with other human-vs-AI knowledge choices rather than in a separate C3 entry. Blind delegation got its own C3 entry (T-C3-04) because it changes what the reliance measure means.
+- **Conflicts and differences found:**
+  - Explanation effects: P01's LIME explanations raised RAIR (P01-7-02); P02 S2's Shapley explanations did not change switching or accuracy (P02-7-10, P02-7-11). Recorded as differing outcomes, not a direct conflict, because task, measure and comparison groups differ (T-C2-04).
+  - Trust measurement: P01 uses self-reported trust, which predicted reliance (P01-7-09); P02 rejects self-report as unreliable for behaviour, citing prior work (P02-1-08), but did not test it. Recorded as a difference (T-C5-08, T-C1-01).
+  - Feedback and performance information: P01 gives no performance information and no main-trial feedback; P02 gives both (T-C5-02, T-C5-03).
+  - Significance thresholds: P01 accepts p < 0.1; P02 implies .05 (T-C6-05).
+  - Internal inconsistency in P02: 70/30 train/trial split vs "reserved 20% test set" (P02-2-06), recorded in T-C2-03. P02 S2's non-concurrent, non-randomised comparison groups (P02-3-11, Inferred) recorded in T-C3-01 and T-C2-04.
+
+## Merge 3: P03 (Buçinca, Malaya, Gajos 2021, To Trust or to Think)
+
+- **Paper added:** P03. One experiment (S1): meal carb replacement with a simulated AI (75% accuracy, feature-based explanations); six reported conditions (no AI; SXAI: explanation, uncertainty; CFF: on demand, update, wait) out of nine run; mixed between/within design with two conditions per participant; MTurk, N = 199 of 260. Supervisors' note for this paper ("Designing an advice-interaction procedure and measuring its benefits and costs") guided placement: the procedures went into T-C3-04 and the costs into the new T-C5-10.
+- **Entries added (2):**
+  - T-C1-04 Checking whether an intervention benefits some participant groups more than others (P03's Need for Cognition audit for intervention-generated inequalities: measure, median split, within-group analyses, findings).
+  - T-C5-10 Measuring the subjective cost of an intervention (preference, mental demand, system complexity items; correlation with performance for H2).
+- **Entries changed (33):**
+  - T-C1-01: added overreliance framing grounded in dual-process theory and the benefit-vs-acceptability aim; caution that P03 measures only the over-reliance side; Agreement extended to three papers; Support 3.
+  - T-C1-02: added P03's H1a/H1b chain, H2 trade-off hypothesis and untested per-condition expectations; caution that H1b failed after H1a (parallel to P02 H1/H2) and that "acceptability" has no single measure; Agreement notes the shared failed-chain outcome; Support 3.
+  - T-C1-03: added a designed systematic error in a simulated AI; Agreement now groups P01 and P03 (systematic, spottable errors) vs P02; Support 3.
+  - T-C2-01: added multi-choice nutrition task with researcher-built ground truth and chance levels; "Neither paper gives a reason" changed to P01 and P02 only, since P03 gives one; Agreement no longer says "binary"; Support 3.
+  - T-C2-02: added designed meals, 26 questions in two blocks, six wrong-advice questions; cautions on ambiguous order wording, unreported image source and few wrong-advice trials; Support 3.
+  - T-C2-03: added simulated AI with set 75% accuracy and the suggestion-generation method (flavour similarity formula copied exactly, harmonic-mean ranking); Agreement now says P01/P02 agree and P03 differs; Support 3.
+  - T-C2-04: decision widened to cover explanations held constant across conditions; added P03's carb/flavour bars; caution on SXAI doing worse than no AI on wrong advice and on proxy tasks; Support 3.
+  - T-C2-05: added P03 interface (image, pull-down menus, ingredient list, on-demand button, 30-second processing message); caution contrasting P02's countdown with P03's wait; Agreement revised because P03 mostly has no unaided step; Support 3.
+  - T-C2-06: added confidence shown as a percentage only on uncertain cases; "Seen only in P02" removed from Applies when; Agreement now differ; Support 2 (P02, P03).
+  - T-C2-07: added P03's lay-friendly task with humans far below the AI overall but able to catch its designed errors; Agreement and Applies when name P01 and P03 as contrasts; Support unchanged as a design choice (P02).
+  - T-C3-01: added mixed between/within design with random per-block assignment and unbalanced data; cautions on no counterbalancing report and dropped participants; Agreement changed from agree to differ; Support 3.
+  - T-C3-02: added separate no-AI condition, SXAI vs CFF categories, unreported exploratory conditions; the no-no-AI-condition option now limited to P01 and P02; Agreement revised; Support 3.
+  - T-C3-03: added identical advice content across AI conditions, ambiguous trial-order randomisation, no covariates in mixed models (Inferred), NFC as moderator split; Support 3.
+  - T-C3-04: renamed from "Showing the AI's prediction or asking for blind delegation" to "Choosing when and whether participants see the AI's advice (advice-interaction procedure)" and widened to include P03's immediate, on-demand, update and wait procedures with their stated reasons and results; Applies when, Cautions and Agreement rewritten; Support 3 (P01 as fixed procedure).
+  - T-C4-01: added MTurk with US-residence and single-participation criteria and optional demographics at the start; eligibility caution revised; Support 3.
+  - T-C4-02: added 260 recruited / 199 analysed without justification; caution on the large exclusion share; Support 3.
+  - T-C4-03: added behavioural exclusion rule (>55% non-plate ingredient) and exclusion for design reasons; Agreement extended; Support 3.
+  - T-C4-04: added $2.5 base with top-performer-per-batch prize; Agreement revised (three bonus forms); Support 3.
+  - T-C5-01: added P03 block procedure with per-block questionnaires and NFC between blocks; Agreement revised (training, timing of subjective measures and demographics); Support 3.
+  - T-C5-02: added P03 as not reported; Support 3.
+  - T-C5-03: added one practice question per block, feedback not reported; Agreement notes all three drop practice trials; Support 3.
+  - T-C5-04: decision widened to "measure or treatment"; added P03's update condition; Applies when and Agreement split between P01/P02 (measurement device) and P03 (intervention); Support 3.
+  - T-C5-05: added P03 overreliance and human-error definitions (copied exactly) and decision categories; cautions on one-sided measure and measure-dependent results; Agreement revised; Support 3.
+  - T-C5-06: added comparison with a no-AI group and the AI's set accuracy; Agreement now covers three papers with three different reasons; Support 3.
+  - T-C5-08: added P03 single-item trust per block and its correlations with performance and overreliance; Agreement now groups P01 and P03 (self-report linked to reliance) vs P02; Support 3.
+  - T-C5-09: added P03's four performance measures (definitions copied exactly) split by AI correctness; Applies when and Agreement revised; Support 3.
+  - T-C6-01: added mixed-effects models with participant random effect and decision-level chi-square; Agreement changed from agree to differ; Support 3.
+  - T-C6-02: added mixed-effects ANOVA, Holm-Bonferroni post-hoc t-tests, Cohen's d, wrong-advice-only analysis, chi-square and correlations; cautions on unstated correlation unit and duplicated F value; Support 3.
+  - T-C6-05: added P03 (no stated alpha, Holm-Bonferroni post-hoc, Cohen's d); Agreement revised; Support 3.
+  - T-C6-06: Agreement line notes that P03 splits by AI correctness rather than confidence level; Support unchanged (1, P02).
+  - T-C7-01: added P03's case where humans alone catch AI errors but AI-assisted groups over-rely; Agreement changed to differ in cause; Support 3.
+  - T-C7-02: added treating the sequential setup as an intervention with a separate no-AI baseline; Applies when no longer says "seen only in P01"; Agreement revised; Support 2 papers discussing it (P01, P03).
+  - T-C7-03: added P03's stated limits, design choices and proxy-task remark; Support 3.
+- **Entries unchanged (3):** T-C5-07, T-C6-03, T-C6-04 (P03 measures no self-confidence, uses no SEM and tests no mediation).
+- **Header:** "Papers merged so far" now P01, P02, P03; context paragraph adds P03 and says entries rest on one to three papers.
+- **Category changes:** None. P03's material fitted C1 to C7.
+- **Placement choices:** The cognitive forcing procedures were merged into T-C3-04 (renamed) rather than given a new entry, because blind delegation (P02) and on-demand, delayed or post-decision advice (P03) answer the same decision of when and whether advice is seen. P03's update condition is also recorded in T-C5-04 and T-C7-02, since it uses the initial-decision sequence as a treatment. The NFC audit got its own C1 entry (T-C1-04) covering question, measure and analysis together, with a moderator note in T-C3-03. Subjective cost items got a new C5 entry (T-C5-10); trust stays in T-C5-08.
+- **Conflicts and differences found:**
+  - Baseline for human-alone performance: P01 and P02 take it from an initial decision in AI conditions; P03 uses a separate no-AI condition (T-C3-02, T-C5-06).
+  - Sequential setup: P01 treats deciding first as a measurement need with possible side effects (including lower over-reliance); P03 uses it as an intervention to reduce over-reliance. Consistent in direction, different in role (T-C5-04, T-C7-02).
+  - Self-reported trust: P01 and P03 both find self-report linked to reliance (P01-7-09; P03-7-08, P03-7-09); P02 rejects self-report citing prior work without testing it. Recorded as a difference, not a direct conflict (T-C5-08).
+  - Explanation outcomes: immediate explanations in P03 left AI-assisted groups doing worse than no AI on wrong advice, while P01 found explanations raised RAIR; task, measure and the role of the explanation differ, so not a direct conflict (T-C2-04).
+  - Cause of no team gain: knowledge limits (P01), aligned errors (P02), heuristic engagement (P03) (T-C5-06, T-C7-01).
+  - Confidence display: P02 (calibrated frequency every trial) found calibration effects; P03 (percentage only on uncertain cases, simulated AI) found no difference from explanation alone; formats and analyses differ (T-C2-06).
+  - Internal issues in P03 recorded under Cautions: ambiguous trial-order wording (P03-5-04), identical F value in two Table 2 rows (P03-7-05), no single acceptability measure for H2 (P03-5-16), unstated correlation unit (P03-6-08), 75% consistency assumes practice questions had correct advice (P03-2-09).
+
+## Merge 4: P04 (Bansal, Wu, Zhou, Fok, Nushi, Kamar, Ribeiro, Weld 2021, Does the Whole Exceed its Parts?)
+
+- **Paper added:** P04. Three study blocks kept apart: S1 pilot on Beer (three between-subject conditions, 50 each), S2 pilots estimating unassisted human accuracy (150 workers), S3 final study (Beer, Amzbook, LSAT; MTurk; RoBERTa with calibrated confidence; between-subjects, about 100 per condition; Human, Team (Conf) and explanation conditions). Supervisors' note for this paper ("Selecting baselines for complementary human-AI performance") guided placement: P04's two baselines and AI-alone reference went into T-C3-02, and its complementary zone into T-C5-06.
+- **Entries added (2):**
+  - T-C1-05 Using pilot studies to set hypotheses, conditions and design values (P04 S1 and S2 pilots and what they changed; P01's pretest, already cited in T-C4-02, added as a second mention).
+  - T-C5-11 Collecting and coding how participants say they used the AI (P04's open-ended question, codebook, inter-annotator agreement and code frequencies).
+- **Entries changed (34):**
+  - T-C1-01: renamed to "Framing the research aim around a reliance, trust-calibration or team-performance construct"; added complementary-team-performance framing with its reasons; caution on accuracy-only outcome; Agreement now separates P01-P03 (reliance in the right cases) from P04 (team accuracy vs both partners); P01's two option lines merged to keep the entry short; Support 4.
+  - T-C1-02: decision widened to include where hypotheses come from; added P04's pilot-derived comparative hypotheses H1–H4 (copied exactly), LSAT adaptation and non-pre-registered subjective ratings; caution that no improvement hypothesis was supported and no pre-registration reported; P01 and P03 option lines tightened; Support 4.
+  - T-C1-03: added Adaptive explanations built around low-confidence errors; cautions on unknown unknowns and Amzbook error correlation; Agreement now pairs P02 and P04 (confidence-flagged errors, overlap limits gains); Support 4.
+  - T-C1-04: Agreement notes P04 does not audit but names user expertise as an unexplored moderator; P04-8-03 added; Support unchanged (1).
+  - T-C2-01: added sentiment on two data sets plus LSAT with reasons; cautions on domain confounds, crowdsourcing scope, LSAT item time; Agreement adds number of tasks; Support 4.
+  - T-C2-02: added selection of unambiguous test items to hit 84% with equal FP/FN rates, LSAT item checks, fixed order; Agreement changed from "agree on over-representing wrong cases" to differ, since P04 fixes overall accuracy instead; Support 4.
+  - T-C2-03: added RoBERTa models, training details, isotonic calibration, 84%/65% on items; caution on unreported held-out and pilot accuracy; Agreement revised; Support 4.
+  - T-C2-04: renamed to "Choosing the explanation technique, strategy and source"; added inline LIME highlights, expert natural-language arguments, Explain-Top-1/Top-2/Adaptive and AI vs expert source; cautions on null results vs confidence, opposite effects by AI correctness, threshold; Agreement now notes P03 and P04 agree in direction (more following of wrong advice); existing option and caution text tightened; Support 4.
+  - T-C2-05: added P04 pane layout, hovering AI with confidence, LSAT separate pane, running accuracy; P01 and P02 option lines merged; Agreement revised; Support 4.
+  - T-C2-06: decision widened (treatment or baseline); added confidence as part of the baseline with isotonic calibration; caution on participants' self-reported thresholds; Agreement now records P02 vs P04 opposite roles for confidence; Support 3 (P02, P03, P04).
+  - T-C2-07: added matching AI accuracy to pilot human accuracy by item selection and per-example error-overlap check; "seen only in P02" and "Only P02 sets relative performance as a design goal" no longer hold: now P02 and P04; caution that S3 human accuracy (0.82 Beer) was below the pilot figure; Support 2 as a design choice.
+  - T-C3-01: added P04 between-subject design per data set (Inferred for S3); cautions on Human-condition recruitment and expertise; Agreement revised; Support 4.
+  - T-C3-02: renamed to "Defining the manipulation and the baseline conditions"; added P04's two baselines, AI-alone reference and strategy × source treatments; caution on what Team (Conf) as baseline means; Agreement rewritten around human baseline, AI baseline and the P02/P04 opposite use of confidence; Support 4.
+  - T-C3-03: P01-P03 material-control options merged into one line; added P04 controls (accuracy, FP/FN, item set and fixed order, expert source for LSAT), tailored instructions, inferred no covariates; Agreement on trial order revised; Support 4.
+  - T-C3-04: added immediate display in all P04 AI conditions with LSAT pane; cautions on anchoring and self-reported prior-guide vs post-check use; Agreement notes P03 and P04 both point to risks of showing advice at once; Support 4.
+  - T-C4-01: added US, ≥97% approval, ≥1,000 tasks criteria; caution on high-stakes generalisation; option lines merged; Support 4.
+  - T-C4-02: added about 100 per condition and pilot numbers; cautions on inconsistent totals (1626 vs more than 1,500) and LSAT arithmetic; Support 4.
+  - T-C4-03: renamed to "Using attention checks, screening and exclusions"; added screening test and speed/pattern exclusions; cautions on unexplained cut-offs and percentages-only retention; Agreement revised; Support 4.
+  - T-C4-04: added P04 pay scheme with accuracy-threshold bonuses tied to AI accuracy; Applies when and Agreement revised; Support 4.
+  - T-C5-01: added P04 procedure; Applies when, Cautions (no reasons for order) and Agreement revised; Support 4.
+  - T-C5-02: added per-item confidence plus feedback and running accuracy, overall accuracy disclosure not reported; Support 4.
+  - T-C5-03: added screening as training and feedback throughout; Agreement now "P02 and P04 give feedback throughout"; "All three drop practice trials" limited to P01-P03; Support 4.
+  - T-C5-04: added P04 as a design with no initial decision; caution on P04's anchoring concern; Agreement notes anchoring named for opposite designs (P01, P04); Support 4.
+  - T-C5-05: added P04 human-AI agreement split by Adaptive threshold; caution on no initial decision and descriptive reporting; Agreement revised; Support 4.
+  - T-C5-06: renamed to "Judging appropriate reliance or complementarity by team performance"; added complementary zone; Agreement changed from "Agree that no study's team beat both" to differ in outcome, since every P04 team condition was complementary; Support 4.
+  - T-C5-09: added team accuracy with 95% CI split by AI correctness and per-example difficulty; caution on accuracy-only outcome and cancelling effects; Support 4.
+  - T-C5-10: renamed to "Measuring subjective ratings of an intervention (cost and perceived usefulness)"; added P04 usefulness Likert items reported descriptively; "Seen only in P03" removed; Agreement now records that in both P03 and P04 ratings did not track performance gains; Support 2 (P03, P04).
+  - T-C6-01: added P04 (unit and repeated trials not stated, Inferred); Support 4.
+  - T-C6-02: decision widened to include which measures to test; added Bonferroni-corrected pairwise tests with z statistics, descriptive complementarity and split analyses, and no tests on non-pre-registered ratings; caution on t vs z; P01 option lines merged; Support 4.
+  - T-C6-05: added P04 threshold not stated, Bonferroni on main tests, 95% CIs; Agreement now says only P04 corrects its main hypothesis tests; Support 4.
+  - T-C6-06: Agreement notes P04's descriptive two-level split of agreement by confidence threshold; P04-5-09 and P04-6-08 added; Support stays 1 paper for the test.
+  - T-C7-01: renamed to "Task difficulty and human knowledge limit appropriate reliance and complementarity"; added comparable accuracy with varying error overlap; Agreement adds P04's cause (error overlap) and P02-P04 agreement; Support 4.
+  - T-C7-02: renamed to "Side effects of advice timing: the sequential setup and its alternatives"; decision widened to advice-first designs; added P04's advice-first limitation and separate Human baseline; Support 3 papers discussing it (P01, P03, P04).
+  - T-C7-03: added P04's stated limits and its reporting inconsistencies; Agreement notes the shared "limited scope" wording with P01; Support 4.
+- **Entries unchanged (4):** T-C5-07, T-C5-08, T-C6-03, T-C6-04 (P04 measures no self-confidence or trust, uses no SEM and tests no mediation).
+- **Header:** "Papers merged so far" now P01, P02, P03, P04; context paragraph adds P04 and its S1/S2/S3 split; entries now rest on one to four papers.
+- **Category changes:** None. P04's material fitted C1 to C7.
+- **Placement choices:** Pilots got their own entry in C1 (T-C1-05) because P04 states their role as iterating on hypotheses and conditions; their effects on materials and screening are cross-linked. Explanation strategy (Top-1/Top-2/Adaptive) and source (AI vs expert) were merged into T-C2-04 rather than given new entries, since they answer the same decision of what explanation to show. P04's usefulness ratings were merged into T-C5-10 (widened) rather than a new entry; the open-ended strategy coding got a new entry (T-C5-11) because no existing entry covers qualitative data. P04's screening test is in T-C4-03 and cross-referenced from T-C5-03.
+- **Conflicts and differences found:**
+  - Team performance: P01, P02 and P03 teams did not beat both human and AI; every P04 team condition was complementary, in a design built for comparable accuracy. Recorded as a difference in outcome tied to setup, not a direct conflict (T-C5-06, T-C2-07).
+  - Role of confidence: P02 tests showing confidence as a treatment over a no-information baseline; P04 uses confidence as the baseline, arguing a prediction without confidence is the weaker baseline (T-C3-02, T-C2-06).
+  - Explanation outcomes: P01 found explanations raised RAIR; P02 S2 found no change; P03 and P04 found explanations shown with advice went with more following of wrong advice; P04 found no gain over confidence. Comparison groups differ, so not a direct conflict (T-C2-04).
+  - Anchoring: P01 names anchoring as a risk of deciding first; P04 names it as a risk of seeing advice first (T-C5-04, T-C7-02).
+  - Subjective ratings vs performance: P03 and P04 agree that ratings did not track performance gains (T-C5-10).
+  - Internal issues in P04 recorded under Cautions: participant totals (1626 vs "more than 1,500"; LSAT 35% of 508 vs 100 per condition) (P04-4-10, P04-4-11, in T-C4-02); "Student's T-tests" reported as z values (P04-6-01, in T-C6-02); 17% vs 17 (5%) explanation validation (P04-7-17, in T-C5-11); between-subjects named only for the pilot (P04-3-09, Inferred, in T-C3-01); LSAT adaptive threshold not reported (P04-2-12, in T-C2-04).
+
+## Merge 5: P05 (Vasconcelos et al. 2023, Explanations Can Reduce Overreliance on AI Systems During Decision-Making)
+
+- **Paper added:** P05, Study 1 only (S1), as the extraction and the supervisors' note ("Operationalising verification effort and task difficulty; begin with one study in the series") specify: maze solving with four exits; Prolific, US, N = 340; simulated AI fixed at 80%; prediction vs prediction plus highlight explanation (between subjects) crossed with task difficulty (easy and medium within one configuration, hard in another). General-methods rows apply to S1. Studies 2-5 are not merged. The supervisors' note guided placement: difficulty and verification cost got a new C3 entry (T-C3-05); the lack of a direct effort measure is recorded under its Cautions.
+- **Entries added (1):**
+  - T-C3-05 Manipulating task difficulty to vary the cost of checking the AI (maze size levels with an unaided pre-test, explanation presence as a second cost factor, halved trials at the hard level, the failed text-length manipulation in two earlier P05 studies; cautions on no effort measure, a weak manipulation check, a floor at the easy level and the hard/trial-count confound).
+- **Entries changed (35):**
+  - T-C1-01: added the cost-benefit framing of overreliance with P05's research question and reasons; Applies when, Cautions (one-sided measure, no effort measure, trust out of scope), Depends, Agreement (P03 and P05 both explain overreliance as non-engagement); Support 5.
+  - T-C1-02: added P05's Prediction 1 and H1A to H1E (copied exactly where quoted), including a pre-registered no-difference hypothesis; Cautions tightened and extended (H1C and H1E not confirmed; H1B accepted without a stated null criterion; floor at easy level; earlier studies stopped early); Agreement notes P05 is the only paper reporting pre-registration; Support 5.
+  - T-C1-03: added designed, checkable errors spread over path lengths with explanations that visibly cross a wall; Agreement now groups P01, P03 and P05 (errors humans can spot); Support 5.
+  - T-C1-04: renamed from "Checking whether an intervention benefits some participant groups more than others" to "Checking whether an intervention's effect depends on participant characteristics"; decision widened to cover hypotheses as well as audits; added P05's continuous NFC × AI condition hypothesis (H1E) and exploratory medium-task result; "Seen only in P03" and "Single paper" no longer hold; Agreement now compares P03 and P05; Support 2 (P03, P05).
+  - T-C1-05: added P05's pilots (AI accuracy from pilot human accuracy, pay, power analysis, training phases, neutral interface), unaided instance pre-test and the stopped earlier studies; "Described in detail only in P04" changed to P04 and P05; Depends and Agreement revised; Support 3.
+  - T-C2-01: added the maze task and its five stated requirements, including the argument against binary tasks for overreliance; Cautions tightened and extended (ecological validity, low stakes, gamified task); Agreement revised; Support 5.
+  - T-C2-02: added generated mazes filtered by a pre-test, fixed wrong-advice count at random positions, errors spread over path lengths; cautions on unstated splits and a six-person pre-test; Agreement revised (P04 and P05 fix accuracy differently; only P05 pre-tests); Support 5.
+  - T-C2-03: added simulated AI fixed at 80% against 83.5% pilot human accuracy; hard-configuration accuracy Inferred; Agreement now pairs P03 and P05 (simulated AIs); Support 5.
+  - T-C2-04: added P05's procedural highlight that crosses a wall when wrong; Applies when, Depends and Agreement revised; existing Cautions tightened and P05 results and "perfect explanation" limits added; Support 5.
+  - T-C2-05: added P05's plain layout with trust cues removed and the pilot finding that small interface details changed results; Agreement contrasts P04's named AI and running accuracy with P05; Support 5.
+  - T-C2-06: P05 added to the "Not shown" option (Inferred); Agreement now "P01 and P05 show none"; Support line reworded.
+  - T-C2-07: added P05 as a third comparable-performance design (simulated accuracy near pilot human accuracy); Applies when no longer limited to P02 and P04; caution on pooled pilot accuracy; Agreement lists three reasons; Support 3 as a design choice.
+  - T-C3-01: added P05's mixed design with difficulty split across configurations; cautions on no assignment procedure, within/between inconsistency (P05-3-07) and halved trials; Agreement revised; Support 5.
+  - T-C3-02: added prediction-only baseline vs explanation (baseline role Inferred) with no human-alone baseline; Agreement now lists three human-baseline choices (initial decision; separate no-AI; none); Support 5.
+  - T-C3-03: added equal content across difficulty and neutral trust cues; trial-order and moderator options extended to P05 (continuous NFC); Agreement revised; Support 5.
+  - T-C3-04: P05 added to the immediate-display option and to Applies when; Agreement notes P05 varies the cost of checking instead of timing; Support 5.
+  - T-C4-01: added Prolific with detailed criteria including a language criterion; caution on practitioners' different costs and unreported demographics; Agreement revised; Support 5.
+  - T-C4-02: added power analysis on pilot data without parameters; "none reports a power analysis" no longer holds and Applies when and Agreement rewritten; caution on earlier studies stopped early; Support 5.
+  - T-C4-03: added "nothing reported" option with the unclear Study 1 exclusion reference; caution; Agreement extended; Support 5.
+  - T-C4-04: added flat $4 payment with no bonus; "Agree on base pay plus a performance bonus" no longer holds, Agreement now Differ; Applies when and Cautions revised; Support 5.
+  - T-C5-01: added P05 procedure; Cautions (reason only for training phases; NFC at end) and Agreement revised; Support 5.
+  - T-C5-02: added accuracy withheld on purpose, with reasons; Agreement notes only P05 gives reasons; Support 5.
+  - T-C5-03: added two training phases with feedback and a feedback-free test phase; caution that P05's pilots suggest feedback matters; Agreement revised; Support 5.
+  - T-C5-04: added P05 as a design with no initial decision (Inferred); Agreement revised; Support 5.
+  - T-C5-05: added P05's overreliance definition (copied exactly) and the 25% chance argument; cautions on one-sided measure and trial-level modelling; Agreement revised; Support 5.
+  - T-C5-08: added P05's six-item scale with trust held neutral by design; Agreement now differ in method and role; Support 4 (P01, P02, P03, P05).
+  - T-C5-09: added exploratory accuracy without definition; caution on untabulated results; Support 5.
+  - T-C5-10: added P05's task survey (collected, not reported); Agreement extended; Support 3 (P05 collected only).
+  - T-C5-11: added P05's closed and free-form questions and the counting of skimming mentions to diagnose a failed manipulation; "Seen only in P04" and "Single paper" no longer hold; Agreement now differ in rigour; Support 2 (P04, P05).
+  - T-C6-01: added random intercepts for participant and maze with trial-level data Inferred; caution on the random-slope reasoning; Agreement revised; Support 5.
+  - T-C6-02: added P05's Bayesian mixed models (formulas copied exactly) and emmeans post-hoc contrasts; caution on unreported model details; Agreement notes only P05 is Bayesian; Support 5.
+  - T-C6-05: decision widened to "significance level or decision rule"; added the 95% credible-interval rule and the H1B acceptance without a stated criterion; Applies when and Agreement revised (P05 corrects none); Support 5.
+  - T-C7-01: added difficulty as a cause of overreliance at fixed AI accuracy; Applies when adds T-C3-05; Agreement adds P05's cause and the P03-P05 agreement; Support 5.
+  - T-C7-02: Applies when and Agreement note P05 uses an advice-first setup without comment; P05-3-02 added; Support unchanged (3 papers discussing it).
+  - T-C7-03: added P05's stated limits and unlisted reporting gaps; Agreement extended; Support 5.
+- **Entries unchanged (5):** T-C5-06 (P05 does not compare the team with human or AI), T-C5-07, T-C6-03, T-C6-04 (no self-confidence, SEM or mediation), T-C6-06 (no confidence-level factor).
+- **Header:** "Papers merged so far" now P01 to P05; context paragraph adds P05 S1 and says entries rest on one to five papers.
+- **Category changes:** None. P05's material fitted C1 to C7; the difficulty manipulation went to C3 as a new entry rather than a new category.
+- **Placement choices:** Task difficulty got its own entry (T-C3-05) because no existing entry covers manipulating the cost of engaging, and the supervisors' note asks for it; its links to task choice (T-C2-01), instance pre-testing (T-C2-02) and validity (T-C7-01) are cross-referenced. P05's NFC hypothesis was merged into T-C1-04 (renamed) rather than a new entry, since it answers the same decision as P03's audit. P05's trust-neutral interface choices were placed in T-C2-05 and cross-linked from T-C3-03, T-C5-02 and T-C5-08. The Bayesian decision rule went to T-C6-05 and the models to T-C6-02. The stopped Wikipedia studies are recorded as pilots (T-C1-05) and as a failed manipulation (T-C3-05).
+- **Conflicts and differences found:**
+  - Explanation effects: P05's explanations reduced overreliance in the hard task (and raised accuracy, exploratory), while in P03 and P04 explanations shown with advice went with more following of wrong advice and P02 S2 found no change. P05 itself argues earlier null results came from tasks where explanations do not lower the cost of checking. Tasks, difficulty and how visible the AI's errors are in the explanation differ, so recorded as a context-dependent difference, not a direct conflict (T-C2-04).
+  - NFC: P03 found its intervention helped mostly high-NFC participants; P05's NFC interaction was not confirmed in the hard task, and its exploratory medium-task pattern had explanations helping less as NFC rose. Different interventions and analyses (median split vs continuous); not a direct conflict (T-C1-04).
+  - Incentives: P01 to P04 pay performance bonuses; P05 pays a flat fee despite naming rewards in its cost-benefit framework (T-C4-04).
+  - Trust: P05 collects self-reported trust but treats trust as something to neutralise by design, a fourth role alongside P01 and P03 (self-report as outcome) and P02 (behaviour only) (T-C5-08).
+  - Thresholds: P05 uses a Bayesian credible-interval rule and accepts a no-difference hypothesis without a stated criterion; the other papers use p-values (T-C6-05).
+  - Internal issues in P05 recorded under Cautions: design described as partly within subjects while random-slope reasoning says fixed effects do not vary within a group (P05-3-07, in T-C3-01 and T-C6-01); exclusion criteria referred to by later studies but not described (P05-4-05, in T-C4-03); hard-configuration counts not stated (P05-2-09, in T-C2-02 and T-C2-03); overreliance defined as a percentage but modelled at trial level (P05-6-09, in T-C5-05 and T-C6-01); model details missing (P05-6-11, in T-C6-02).
+
+## Merge 6: P06 (Zhang, Buchner, Liu, Butz 2024, MuC 2024)
+
+- **Paper added:** P06, one study (S1): profession classification from short biographies (five classes); Prolific, native English speakers in the US, UK or Canada with at least an undergraduate degree, N = 200 (97 with explanations, 103 without); logistic regression (0.89 test accuracy, 73.7% experienced); prediction shown at once, with or without LIME highlights (between subjects); an unaided labelling phase first; decision difficulty measured per instance from unaided answers and varied within participants. The 12-volunteer pre-study is treated as part of S1 (instance selection), as the extraction does. The supervisors' note ("Selecting task instances; difficulty as a boundary condition") guided placement: the selection procedure was added in full to T-C2-02, difficulty was folded into T-C3-05, and a new entry covers the difficulty measure.
+- **Entries added (1):**
+  - T-C5-12 Measuring per-instance difficulty (P06's agreement-based score, Equation 1 copied exactly; preliminary vs final scores; rejected per-decision subjective ratings; P04's per-example unassisted accuracy added as a second option, its evidence ID P04-5-10 also remaining in T-C3-05 and T-C5-09; P05's unreported difficulty items noted).
+- **Entries changed (35):**
+  - T-C1-01: added the boundary-condition framing (RQ copied exactly; decision difficulty vs complexity-based difficulty); Applies when, Cautions (one-sided overreliance definition), Depends and Agreement (P05 and P06 ask the same question with different difficulty notions); Support 6.
+  - T-C1-02: added informal expectations without numbered hypotheses (Inferred) and no pre-registration; caution that the expected null for easy decisions did not hold; Agreement notes P05 and P06 expected opposite directions at high difficulty; Support 6.
+  - T-C1-03: added real-model errors filtered so the unaided majority did not share them; caution on volunteer-based selection and the score's scope; Agreement groups P06 with P01, P03 and P05; Support 6.
+  - T-C1-04: Agreement notes P06 uses participant characteristics only as covariates; evidence added; Support line notes this (still 2 papers for moderation).
+  - T-C1-05: added P06's unaided pre-study and the tested-then-dropped subjective ratings; Applies when widened; "Only P05 pre-tests instances" no longer holds, Agreement revised; Support 4.
+  - T-C2-01: added the profession task with reasons; caution on single task, needed background and binary gender in the data; Agreement revised; Support 6.
+  - T-C2-02: added P06's multi-stage selection, fixed correct-AI fillers and per-participant random split across phases; cautions on author judgement, thin per-instance data and the inconsistent difficulty range; "Only P05 filters instances by an unaided pre-test" no longer holds; Support 6.
+  - T-C2-03: added real model with test accuracy 0.89 and 73.7% experienced via fillers; Agreement now groups P01, P02 and P06 (overall vs experienced); Support 6.
+  - T-C2-04: added LIME highlights as treatment; P06 results (help on easy, harm on hardest decisions) under Cautions; Agreement records the P05-P06 conflict; Support 6.
+  - T-C2-05: added P06's first-person robot interface with round counter; caution that these resemble cues P05 removed; Agreement revised; Support 6.
+  - T-C2-06: P06 added to "Not shown" (Inferred); Agreement and Support revised.
+  - T-C2-07: added P06's instance-level control of error overlap as a contrast option; Agreement links it to P02's and P04's concern; Support line revised.
+  - T-C3-01: added between-subject explanation factor with measured within-participant difficulty and a no-AI phase; cautions on unreported assignment and the fixed phase order; Agreement revised; Support 6.
+  - T-C3-02: added within-participant no-AI phase as a baseline level; caution that it uses other instances and comes first; Agreement now lists four human-baseline choices; Support 6.
+  - T-C3-03: added P06's randomised order with resampled split, equal disclosure and feedback, and demographic covariates with merged categories and contrast coding; "Agree ... on no general covariates" no longer holds, Agreement rewritten; Support 6.
+  - T-C3-04: P06 added to immediate display and to papers naming it as a limitation; Support 6.
+  - T-C3-05: renamed from "Manipulating task difficulty to vary the cost of checking the AI" to "Varying task or decision difficulty: manipulated effort or measured ambiguity"; decision widened to measured difficulty; P06 option added; "Seen only in P05" and "Single paper" no longer hold; cautions on measured (non-randomised) difficulty, limited range and score scope; Agreement records the conflict with P05; whole entry tightened; Support 2.
+  - T-C4-01: added content-related eligibility criteria with a reason; "only P05 states a language criterion" no longer holds; Agreement revised; Support 6.
+  - T-C4-02: added N = 200 without justification and answers per instance; caution that per-instance counts matter when difficulty is an instance score; Support 6.
+  - T-C4-03: added attention checks in both phases plus a 5-second rule; caution on missing reasons; Agreement revised (P04 and P06 both use time); Support 6.
+  - T-C4-04: added £2 base plus £0.01 per correct answer; caution that so small a bonus is not discussed; Agreement revised; Support 6.
+  - T-C5-01: added P06's procedure; cautions on reasons and the optional exit survey; Agreement revised; Support 6.
+  - T-C5-02: added accuracy withheld without reason and no feedback at all; Agreement notes P06 lists this as a limit; Support 6.
+  - T-C5-03: added no practice, unaided labelling phase as familiarisation, no feedback; Agreement revised; Support 6.
+  - T-C5-04: added an unaided block on other instances instead of a per-trial initial decision; caution that it does not give each person's own answer on AI-assisted instances; Agreement revised; Support 6.
+  - T-C5-05: added binary agreement with wrong AI on selected instances, compared with unaided agreement; caution that selection works only at the majority level; Agreement revised; Support 6.
+  - T-C5-09: added accuracy on wrong-AI instances vs unaided accuracy; Agreement notes P05 and P06 found accuracy gains at opposite ends of difficulty; Support 6.
+  - T-C5-11: added P06's per-instance consideration ratings (questions copied exactly) and their null results; Applies when and Agreement revised; Support 3.
+  - T-C6-01: added P06's stated decision-level unit with random intercepts and difficulty slopes; "None clearly states its unit" no longer holds; caution on no instance random effect; Agreement notes P05 and P06 make opposite random-slope choices; Support line revised.
+  - T-C6-02: added mixed logistic regression with likelihood ratio tests, per-group follow-ups with marginal means and linear hypothesis tests, and mixed linear models for ratings; cautions on assumption checks and ratings as continuous (Inferred); Agreement revised; Support 6.
+  - T-C6-05: added p < .05 stated with one effect at p < 0.1, no correction, odds ratios with CIs; cautions on uncorrected tests near .05 and the scale of difficulty odds ratios (Inferred); Agreement revised; Support 6.
+  - T-C6-06: Agreement notes P06's interaction has the same form but is not a calibration test; evidence added; Support unchanged.
+  - T-C7-01: added decision difficulty as a boundary condition and the verifiability explanation; Agreement records P06's cause, the P05-P06 conflict and a P03-P06 agreement; Support 6.
+  - T-C7-02: added P06's naming of its single advice-first setup; Support 4 papers discussing it.
+  - T-C7-03: added P06's stated limits and unlisted reporting gaps; Agreement revised (P06 does not name lay participants); Support 6.
+- **Entries unchanged (6):** T-C5-06 (P06 does not compare the team with human and AI alone), T-C5-07, T-C5-08 (no trust or confidence measure; AI attitude only as a covariate, recorded in T-C3-03), T-C5-10 (P06 rates consideration, not the intervention; recorded in T-C5-11), T-C6-03, T-C6-04.
+- **Header:** "Papers merged so far" now P01 to P06; context paragraph adds P06 and says entries rest on one to six papers. Total entries: 42.
+- **Category changes:** None. P06's measured difficulty fits C3 (as a factor) and C5 (as a measure).
+- **Placement choices:** Rather than a separate entry for measured difficulty as a factor, T-C3-05 was renamed and widened because P05 and P06 answer the same design question (does an aid's effect depend on difficulty?) with different operationalisations; keeping them together makes their conflict visible. The difficulty score itself got its own entry (T-C5-12) because it is a reusable measurement element with a formula and a rejected alternative. The unaided labelling phase is recorded as a baseline (T-C3-02), as a substitute for an initial decision (T-C5-04) and in procedure and training (T-C5-01, T-C5-03). The exit-survey consideration items went to T-C5-11 rather than T-C5-10.
+- **Conflicts and differences found:**
+  - Explanations × difficulty: P05 found explanations reduced overreliance only in hard mazes; P06 found they reduced agreement with wrong AI for easy decisions and increased it for the hardest. Difficulty is defined differently (effort/complexity vs ambiguity among answers; P06 makes this distinction itself), explanations differ in how visibly they reveal errors (a path through a wall vs word highlights), and P06 ties its result to verifiability. Recorded as a context-dependent conflict in T-C2-04, T-C3-05 and T-C7-01, not resolved into a rule.
+  - Floor at easy level: P05 saw overreliance near 0% on easy mazes; P06 saw overreliance even on its easiest decisions (T-C7-01).
+  - Self-report vs behaviour: P06's consideration ratings showed no significant effects while behaviour did (T-C5-11); P04 and P03 earlier found subjective ratings did not track performance (T-C5-10). Consistent in direction; different measures.
+  - Covariates: P01 to P05 use none; P06 adds demographic and AI-related covariates (T-C3-03).
+  - Random slopes: P05 omits them for a within-participant difficulty factor; P06 includes them (T-C6-01).
+  - Internal issues in P06 recorded under Cautions: difficulty range reported inconsistently (text 0.1 to 0.66; table 0.055 to 0.611; P06-2-20, in T-C2-02 and T-C7-03); assignment not described despite unequal groups (P06-3-03, in T-C3-01); no instance random effect; no correction across many tests (P06-6-11, in T-C6-05).
+
+## Merge 7: P07 (He, Kuiper, Gadiraju 2023, CHI 2023)
+
+- **Paper added:** P07, one study (S1): four-option logical reasoning from the Reclor data set; Prolific, proficient English speakers over 18 with at least 90% approval, 314 recruited, 249 analysed (62 or 63 per condition); advice from LogiFormer, with correctness configured by the researchers (4 of 6 correct per batch, about 66.7%; Inferred), with or without top-5 logic-unit highlights; two-stage trials (decide alone, then with advice); 2 x 2 between-subjects design (tutorial with performance feedback and contrastive explanations x explanations) plus a within-participant comparison of a batch before and a batch after the tutorial; self-assessment of own performance measured per batch to study the Dunning-Kruger effect. The 10-person pilot is treated as part of S1 (task selection), as the extraction does. The supervisors' note ("Measuring competence self-assessment; keep later author clarifications separate from the paper") guided placement: self-assessment was given full detail in T-C5-07 and in the grouping option of T-C1-04. The extraction contains no later author clarifications, so nothing needed separating; T-C5-07 notes this.
+- **Entries added (0):** None. Every P07 decision fitted an existing entry.
+- **Entries changed (38):**
+  - T-C1-01: added the metacognitive-bias framing (RQ1 and RQ2 copied exactly; DKE operationalised by overestimated self-assessment and the bottom quartile); Applies when, Cautions (DKE cannot be pre-identified), Depends and Agreement (P07 targets under-reliance; reuses P01's ratios); Support 7.
+  - T-C1-02: added H1 to H4 (copied exactly) as a chain from measured bias to intervention to reliance; caution on partial support and correlation-only test of the chain; Agreement revised; Support 7.
+  - T-C1-03: added errors set by count with no type or rule (configured advice Inferred); caution; Support 7.
+  - T-C1-04: renamed from "Checking whether an intervention's effect depends on participant characteristics" to "Checking whether reliance or an intervention's effect depends on participant characteristics", because P07's H1 concerns reliance by group, not an intervention effect; decision widened to measured states; P07's self-assessment and quartile grouping added; cautions on post hoc, performance-based groups, subgroup sizes and opposite subgroup effects; Agreement notes P03 and P07 both found effects concentrated in or reversed between subgroups; Support 3.
+  - T-C1-05: added P07's pilot (unaided answers with confidence, difficulty from 6 usable participants) and trial runs setting the submit delay; caution on small pilot and batch perception; Agreement revised; Support 5.
+  - T-C2-01: added Reclor logical reasoning with reasons; cautions on transferability and content biases; Agreement notes P04 LSAT and P07 both use four-option logical reasoning (P04's model fine-tuned on ReClor); Support 7.
+  - T-C2-02: added difficulty-matched batches and a tutorial set from a pilot, random batch order and shuffling; cautions; Agreement revised (only P07 matches sets on difficulty); Support 7.
+  - T-C2-03: added named real model with configured advice correctness and unreported model accuracy (Inferred); Agreement and human-vs-AI comparison revised; Support 7.
+  - T-C2-04: added logic-unit attention highlights (formula copied exactly); null effects and low helpfulness ratings under Cautions; Agreement records the P01-P07 difference; Support 7.
+  - T-C2-05: added P07's two-page layout, task counter and 30-second submit delay; Applies when, Cautions and Agreement revised; Support 7.
+  - T-C2-06: P07 added to "Not shown" (Inferred); Agreement and Support revised.
+  - T-C2-07: added P07 as a contrast (humans below the AI, no stated match; perceived vs actual skill); Applies when, Cautions, Agreement; Support line revised.
+  - T-C3-01: added 2 x 2 between-subjects plus within-person before/after; cautions on undescribed assignment, fixed sequence, within-tutorial-only before/after tests and unbalanced post hoc groups; Agreement revised; Support 7.
+  - T-C3-02: added the tutorial as an intervention on the user, crossed with explanations; caution that the tutorial bundles feedback, contrastive explanation and visible AI errors; Agreement revised (only P07 manipulates something other than the AI output or interaction); Support 7.
+  - T-C3-03: added P07's controlled factors and order, and pre-task covariates (ATI, TiA-PtT) used only in the trust ANCOVA; Agreement on covariates, order and moderators revised; Support 7.
+  - T-C3-04: P07 added to "after own decision", citing P03's update condition; Applies when and Agreement revised; Support 7.
+  - T-C3-05: Agreement notes P07 holds difficulty equal across batches instead of varying it; evidence added; Support line notes P07.
+  - T-C4-01: added P07's criteria and demographics; Agreement revised (approval thresholds 90% to 99%; English criteria); Support 7.
+  - T-C4-02: added G*Power analysis with all parameters and over-recruitment; "Only P05 reports a power analysis" no longer holds, Applies when rewritten; caution that key P07 tests use post hoc subgroups (Inferred); Agreement revised; Support 7.
+  - T-C4-03: added embedded attention checks and an enforced minimum time; caution on inconsistent check count; Agreement revised; Support 7.
+  - T-C4-04: added £2.5 plus £0.1 per correct decision with the "vulnerability" reason; cautions on estimated vs actual time and unclear initial/final basis; Agreement revised; Support 7.
+  - T-C5-01: added P07's procedure with per-batch questionnaires; Agreement revised; Support 7.
+  - T-C5-02: added accuracy not stated (Inferred) with AI errors seen only in the tutorial; caution linking this to the authors' algorithm-aversion explanation and unchanged trust; Support 7.
+  - T-C5-03: added the feedback tutorial as treatment; cautions on its side effects; "None tests the effect of feedback itself" no longer holds and was revised; Support 7.
+  - T-C5-04: added P07's two-stage trial with reasons; Applies when, Cautions, Depends and Agreement revised (P07 uses as a fixed setup what P03 tests as a treatment); Support 7.
+  - T-C5-05: added Agreement Fraction, Switch Fraction, Schemmer reliance patterns, RAIR and RSR (formulas copied exactly); cautions on four-option use, very few cases per batch (Inferred) and overall measures missing appropriateness shifts; Agreement revised; Support 7.
+  - T-C5-06: Agreement notes P07's descriptive team-vs-AI note; Support line revised.
+  - T-C5-07: renamed from "Measuring self-confidence" to "Measuring self-confidence and self-assessment of own performance"; decision widened to beliefs about own performance and their calibration; P07's self-assessment question, Self-assessment and Degree of Miscalibration (formulas copied exactly) and pilot per-task confidence added; "Seen only in P01" and "Single paper; no comparison yet" no longer hold and were replaced; cautions on the final-decision basis (Inferred, unsure), few tasks and post hoc grouping; Support 2.
+  - T-C5-08: added the TiA questionnaire (propensity before, trust after each batch); caution that trust did not change and propensity did not relate to reliance; Agreement revised; Support 5.
+  - T-C5-09: added Accuracy and Accuracy-wid (copied exactly) and time on task; cautions; Agreement revised; Support 7.
+  - T-C5-10: added P07's explanation helpfulness item; Agreement notes ratings and behaviour agreed in P07; Support 4.
+  - T-C5-12: added pilot accuracy per task for batch matching; caution; Agreement revised; Support 3.
+  - T-C6-01: added per-participant per-batch aggregation with paired tests (Inferred); caution on very few cases per batch; Agreement revised; Support 7.
+  - T-C6-02: added P07's Kruskal-Wallis, Mann-Whitney, one-sided Wilcoxon, Spearman, two-way ANOVA on batch 2 and trust ANCOVA; cautions on the non-parametric vs ANOVA inconsistency, batch-2-only H4 test and pooled vs subgroup results; Agreement revised; Support 7.
+  - T-C6-05: added a pre-set Bonferroni alpha of .0125 with double marking at .05; cautions on in-between results and family coverage (Inferred); Applies when revised (P07 gives a reason for its threshold, so "None of the papers gives reasons for its threshold" no longer holds); Agreement revised; Support 7.
+  - T-C7-01: added self-assessment as a limit on appropriate reliance; caution that recalibration harmed underestimators; Agreement adds P07's cause and the P01-P07 agreement on under-reliance; Support 7.
+  - T-C7-02: added P07's adoption of the two-stage setup with reasons but no discussion of side effects; Applies when and Agreement revised; Support unchanged (4 papers discussing it).
+  - T-C7-03: added P07's stated limits and unlisted reporting gaps; Agreement revised; Depends adds T-C5-07; Support 7.
+- **Entries unchanged (4):** T-C5-11 (P07 collects no self-reports on how the AI was used; its missing input on perceived understanding is recorded in T-C2-04 and T-C5-10), T-C6-03, T-C6-04 (no SEM or mediation test), T-C6-06 (no AI-confidence factor).
+- **Header:** "Papers merged so far" now P01 to P07; context paragraph adds P07 and says entries rest on one to seven papers. Total entries: 42.
+- **Category changes:** None. Self-assessment fits C5 (measure) and C1 (grouping); the tutorial fits C3 (manipulation) and C5 (feedback).
+- **Placement choices:** Self-assessment was merged into T-C5-07 rather than given a new entry, because both P01's confidence and P07's self-assessment answer the same decision (whether and how to measure people's beliefs about their own correctness) and the spec prefers fewer, richer entries; the entry was renamed so the supervisors' focus stays visible. The post hoc self-assessment and quartile groups went to T-C1-04 (renamed) next to the NFC moderators. The tutorial is recorded as a manipulation (T-C3-02) and as feedback (T-C5-03). P07's reuse of P01's RAIR and RSR and P02's switch and agreement measures was placed in T-C5-05.
+- **Conflicts and differences found:**
+  - Explanations and RAIR: P01 found LIME explanations raised RAIR; P07, using the same two-stage setup and RAIR/RSR, found no effect of logic-unit highlights. Task (binary deception detection vs four-option reasoning), explanation type and P07's crossed tutorial differ; recorded as a context-dependent conflict in T-C2-04.
+  - Update procedure: P03 tests deciding first (update) as a cognitive forcing intervention; P07 cites it as the model for a fixed two-stage setup in every condition (T-C3-04, T-C5-04).
+  - Subgroup effects: P03 (CFF helping mostly high-NFC participants) and P07 (tutorial helping overestimators, harming underestimators, null when pooled) agree that pooled results can hide subgroup effects (T-C1-04).
+  - Self-reported trust: P01 and P03 found self-reported trust linked to reliance; in P07 trust propensity did not correlate with reliance and trust did not change after the intervention (T-C5-08).
+  - Under-reliance: P01 (low RAIR) and P07 (overestimators) both report under-reliance, while P03, P05 and P06 focus on overreliance (T-C7-01).
+  - Statistics: P07 notes non-normality and uses rank-based tests, where P01 noted it and used t-tests; P07 is the only paper with a power analysis that states all parameters and the only one that states its Bonferroni family size (T-C4-02, T-C6-02, T-C6-05).
+  - Internal issues in P07 recorded under Cautions: three vs four attention checks (P07-4-06, in T-C4-03 and T-C7-03); non-parametric approach stated but H4 tested by ANOVA (P07-6-14, in T-C6-02); assignment method not described (P07-3-05, in T-C3-01); AI accuracy disclosure and model accuracy not reported (P07-5-20, P07-2-09, in T-C5-02, T-C2-03); whether self-assessment is scored against final decisions is Inferred, unsure (P07-5-15, in T-C5-07).
+
+## Merge 8: P08 (Ma et al. 2025, Towards Human-AI Deliberation, CHI 2025)
+
+- **Paper added:** P08, one exploratory study (S1): graduate admission prediction from synthesised tabular profiles (four main cases, chosen because human and AI opinions conflicted in pilot work; labels binarised); Prolific, US residents previously admitted to a US graduate program, 174 recruited, 153 analysed; a linear model (80% on its test set; about 50-60% on the study cases) whose dimension-level opinions were discussed through a GPT-3.5 dialogue (Deliberative AI) or shown as a recommendation with feature-contribution explanations after an initial prediction (XAI), plus Human Alone; three conditions between subjects; open RQs, no hypotheses. Pilot work (S2: 30 Prolific participants) is treated as pilot material, as the extraction does. The supervisors' note ("Evaluating conversational assistance and deliberation") guided placement: the deliberative system got a new C2 entry (T-C2-08); its evaluation measures were merged into the existing measurement entries (T-C5-05, T-C5-07, T-C5-08, T-C5-10, T-C5-11).
+- **Entries added (1):**
+  - T-C2-08 Designing a conversational (deliberative) AI assistant (Weight of Evidence and DQI basis; LLM for language with a domain model for content; dialogue flow; AI opinion update formula, Eq. 1 copied exactly; pilot checks of LLM components; participants' reported benefits and drawbacks; ethics of AI opinion updates). Seen only in P08.
+- **Entries changed (38):**
+  - T-C1-01: added the exploratory-probe framing (RQ1 to RQ3 quoted); Applies when, Cautions (exploratory, illustrative task), Depends, Agreement (P08 counts under-reliance, like P01 and P07); Support 8.
+  - T-C1-02: added open RQs without hypotheses (Inferred) and no pre-registration; Applies when, Cautions, Agreement; Support 8.
+  - T-C1-03: added cases of human-AI conflict where both partners are near chance; caution on ambiguous-only cases and unstated case accuracy; Agreement links P06 and P08 (both keep cases where people's views differ from the AI's); Support 8.
+  - T-C1-04: Agreement notes P08 collects AI expertise but tests no groups; P08-3-09 added; Support line notes this (still 3 papers).
+  - T-C1-05: added P08's pilot (intention coding, Intention Analyzer accuracy, LLM-human κ, conflict cases, task count from fatigue); "Described in detail in P04, P05, P06 and P07" changed to P04 to P08; caution on one vs two pilots and unreported pilot eligibility and pay; Agreement (only P08 uses pilots to build and check the AI); Support 6.
+  - T-C2-01: added graduate admission on synthesised data with reasons; cautions on synthesised data, subjective ground truth, scale-valued documents and tabular-only design; Agreement revised ("known ground truth" qualified; binary and tabular lists extended); Support 8.
+  - T-C2-02: added five conflict cases with random order and the fatigue reason; trial-count and order lists extended; Support 8.
+  - T-C2-03: added the linear domain model (80% test, about 50-60% on cases) plus GPT-3.5; overall-vs-experienced list extended to P08; caution on unstated case accuracy; Support 8.
+  - T-C2-04: added P08's feature contributions as XAI baseline and as dimension-level opinions with meta-explanations; caution on XAI over-reliance and below-Human-Alone accuracy; Agreement rewritten and tightened to include P08; P02 S2 and P07 cautions tightened (no evidence IDs lost); Support 8.
+  - T-C2-05: added the three-region deliberative interface and the XAI layout; Agreement lists P08 among unaided-step designs and decision formats; Support 8.
+  - T-C2-06: P08 added to "Not shown" (Inferred; uncertainty used only internally); Agreement and Support revised.
+  - T-C2-07: added P08 as near-chance comparability through case selection, not a stated goal; Applies when, Cautions, Agreement; Support line revised.
+  - T-C3-01: added three-condition between-subject design; "P05, P06 and P07 do not say how participants were assigned" changed to P05 to P08; Support 8.
+  - T-C3-02: added Deliberative AI vs XAI vs Human Alone; caution on the bundled treatment (Inferred); Agreement (separate no-AI condition now P03, P04 and P08; explanation baseline P03 and P08); Support 8.
+  - T-C3-03: added equal judgement order and explanation basis (Inferred from figures), undisclosed update mechanism, P08 among no-covariate and random-order papers; caution on condition-specific pay; Support 8.
+  - T-C3-04: added advice reached through dialogue; P08's XAI added to after-own-decision; "dialogue only in P08" added to Applies when; caution with P08 results; Agreement notes P03-P08 agreement on more engagement lowering following of wrong advice; Support 8 (P08 as manipulation).
+  - T-C3-05: Agreement notes P08 uses only ambiguous cases; P08-8-05 added; Support line revised (still 2 papers).
+  - T-C4-01: added experience-based eligibility with reasons; "all seven" changed to "all eight"; approval and English lists extended; Support 8.
+  - T-C4-02: added G*Power analysis with parameters and a final N below the target; Applies when rewritten ("P07's power analysis" now P07's and P08's); caution on the shortfall (Inferred); Support 8.
+  - T-C4-03: added undescribed attention checks plus a qualification test; caution; Agreement (P04 and P08 check understanding first); Support 8.
+  - T-C4-04: added accuracy-threshold bonus and length-based pay for one condition; Agreement and Applies when lists extended; caution on unstated base and condition-specific pay (Inferred); Support 8.
+  - T-C5-01: added P08's procedure; Cautions (no reason for order; Human Alone ratings unclear) and Agreement lists extended; Support 8.
+  - T-C5-02: added capability disclosed but accuracy and update mechanism not; caution on participants' uncertainty about updates; Support 8.
+  - T-C5-03: added one-task tutorial with qualification questions, no feedback described (Inferred); Agreement revised; Support 8.
+  - T-C5-04: added independent judgement first in both AI conditions; Applies when, Cautions, Depends and Agreement extended to P08; Support 8.
+  - T-C5-05: added agreement and switch fractions and over- and under-reliance ratios (formulas copied exactly); cautions on initial vs updated AI prediction, very few cases and the under-reliance ratio not conditioning on the initial decision (Inferred); Agreement revised ("the first paper here to combine both families" kept for P07, P08 added); Support 8.
+  - T-C5-06: added DAI vs XAI vs Human Alone accuracy against the AI line, untested; Applies when and Depends extended; Agreement notes complementarity not established; Support 5.
+  - T-C5-07: added a single end-of-study confidence item; caution on XAI's higher confidence with lower accuracy; Agreement revised; Support 3.
+  - T-C5-08: added P08's single trust item; caution on lower trust with less over-reliance; Agreement revised; Support 6.
+  - T-C5-09: added final accuracy across three conditions; caution on subjective ground truth; Support 8.
+  - T-C5-10: added P08's perception and experience items (quoted); caution on null workload and lower satisfaction; Agreement adds a P03-P08 comparison; Support 5.
+  - T-C5-11: decision widened to include coding interaction logs; added P08's open questions and log coding; caution on 32% vs 31% and no agreement statistic (Inferred); Agreement revised; Support 4.
+  - T-C6-01: added per-participant fractions with rank tests (Inferred); Agreement and Support revised.
+  - T-C6-02: added Shapiro-Wilk, Mann-Whitney and Kruskal-Wallis with Bonferroni post hoc; "only P07 uses rank-based tests" and "None reports adequate assumption handling" no longer hold and were rewritten; Support 8.
+  - T-C6-05: added P08's marked thresholds, partial correction and absence of effect sizes; Agreement lists extended; Support 8.
+  - T-C7-01: added ambiguous cases hard for both partners; Applies when adds case choice; Agreement adds P08's cause and the P01-P08 near-chance parallel; Support 8.
+  - T-C7-02: Applies when, Cautions and Agreement note P08 uses the sequential setup in both AI conditions without discussing side effects; P08-3-06 added; Support unchanged (4 papers discussing it).
+  - T-C7-03: added P08's stated limits and unlisted reporting gaps; Agreement revised (P08 argues for high-stakes use, unlike P03 and P05); Depends adds T-C2-08; Support 8.
+- **Entries unchanged (4):** T-C5-12 (P08 computes no per-instance difficulty score; its case choice is recorded in T-C2-02 and T-C1-03), T-C6-03, T-C6-04 (no SEM or mediation test), T-C6-06 (no AI-confidence factor).
+- **Header:** "Papers merged so far" now P01 to P08; context paragraph adds P08 and says entries rest on one to eight papers. Total entries: 43.
+- **Category changes:** None. The deliberative system fits C2 (materials and AI) as a new entry; its comparison fits C3 and its measures C5.
+- **Placement choices:** The conversational assistant got a new entry (T-C2-08) because no existing entry covers dialogue structure, LLM grounding or an AI that updates its stated opinions; its explanation content is cross-referenced to T-C2-04 and its timing to T-C3-04 and T-C5-04. P08's evaluation measures were merged into existing entries rather than a new one, following the spec's preference for fewer, richer entries: reliance ratios in T-C5-05, decision confidence in T-C5-07, trust in T-C5-08, perceptions and workload in T-C5-10, open answers and dialogue logs in T-C5-11. Pilot validation of LLM components is recorded both in T-C1-05 and in T-C2-08.
+- **Conflicts and differences found:**
+  - Explanations: in P08 the XAI condition over-relied more than Deliberative AI and its accuracy fell below Human Alone (untested), in line in direction with P03 and P04 and unlike P01; task, comparison and case selection differ, so recorded as context-dependent (T-C2-04).
+  - Engagement-demanding procedures: P03 (CFF vs SXAI) and P08 (Deliberative AI vs XAI) both found less following of wrong advice; costs showed up as higher complexity ratings in P03 and lower satisfaction in P08, with no workload difference in P08 (T-C3-04, T-C5-10).
+  - Self-reported trust: P08 found lower trust in the condition with less over-reliance; P01 and P03 found trust linked to reliance and P07 found trust unchanged (T-C5-08).
+  - Confidence and accuracy: P08's XAI participants were more confident than Human Alone while less accurate (T-C5-07).
+  - Statistics: P07 and P08 both check normality and use rank-based tests; P08 corrects only its three-condition post-hoc tests and reports no effect sizes (T-C6-02, T-C6-05).
+  - Internal issues in P08 recorded under Cautions: one vs two pilot studies (in T-C1-05); final N 153 below the power target of 159 (P08-4-06, in T-C4-02); AI accuracy on study cases 50-60% in text vs 50% in a figure (P08-2-06, in T-C2-03); 32% vs 31% of dialogues questioning the AI (P08-7-10, in T-C5-11); initial vs updated AI prediction in agreement fraction not stated (P08-5-05, in T-C5-05); assignment method not described (P08-3-05, in T-C3-01).

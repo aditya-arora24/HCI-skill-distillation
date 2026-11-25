@@ -46,3 +46,16 @@ materials/    supervisors' files (on this computer only)
 ./tools/check_versions.sh          # checks the final files all use arXiv v3 page numbers
 ./tools/make_with_skill_prompt.sh  # builds 4-tests/next-run-prompt.md from the current skill
 ```
+
+## Check-in 2 (26 November 2026): from one paper to eight
+
+| What | Where |
+| --- | --- |
+| Plan | `check-in-2/plan.md` |
+| The 10 papers and how they were chosen | `papers/README.md`, `papers/corpus.csv` |
+| Extraction schema and prompt | `extractions/schema.md`, `extractions/prompt.md` |
+| Raw extractions (P01–P08) and checks | `extractions/raw/`, `extractions/first-pass-check.md` |
+| Taxonomy (43 entries) and how it was built | `taxonomy/index.md`, `taxonomy/taxonomy.md`, `taxonomy/changelog.md`, `taxonomy/FROZEN.md` |
+| Skill that uses the taxonomy | `skill/study-design-knowledge/SKILL.md` |
+| Validation on the 2 holdout papers | `validation/results.md` |
+| Cost estimate | `cost/summary.md` |

@@ -1,0 +1,111 @@
+# Taxonomy frozen
+
+Frozen at 2026-11-24T09:13:09Z (UTC), 24 November 2026, after merging P01–P08 and before any holdout paper (V01, V02) was opened by anyone or any helper.
+
+Contents: 43 entries in 7 categories, built in 8 incremental merges, one paper per merge, each by a fresh Claude helper that saw only the specification, the current taxonomy and one extraction. 866 extraction row IDs cited, all checked to exist.
+
+From this point the taxonomy and skill are not changed. The SHA-256 hashes below let anyone check that the files used in validation are the frozen ones (`shasum -a 256 -c` from the repository folder).
+
+```
+44f9deec54e732819f2d48dc6f1d17208ffd956e4fb9ffec99a160ddd3db1e13  skill/study-design-knowledge/SKILL.md
+cb901d262738692f1f36fe645e1b92d762d6ac8c4464291283c1884c7a145498  skill/study-design-knowledge/taxonomy/entries/T-C1-01.md
+ab0b45c9dc001fff879632327fb823609cc8823b3c6d215e6b2d069641c7a4ff  skill/study-design-knowledge/taxonomy/entries/T-C1-02.md
+f28b12c5331e36167068b31fa0683e446c1c1355161076c0f3330bd0bf90eacc  skill/study-design-knowledge/taxonomy/entries/T-C1-03.md
+2a699a3c023bcb67ad628d171bccbdb956391d626da01ec90f74b23dcd9c2d59  skill/study-design-knowledge/taxonomy/entries/T-C1-04.md
+885925db9fc755c465887f39f699fafc3dd429850a81dbb614c150c403d06982  skill/study-design-knowledge/taxonomy/entries/T-C1-05.md
+5a4709fd0d043dc2ab4cca3abcf923935255a6a33ce23f7cef84991832872103  skill/study-design-knowledge/taxonomy/entries/T-C2-01.md
+d793f52339fa0dae8685fa6dbc9a6a35d92d60bb9117dd931e09499a4be283a5  skill/study-design-knowledge/taxonomy/entries/T-C2-02.md
+7c43e2a3f52445d310668983d9ed0ce3b552fd42f127214233f9e283577ea12e  skill/study-design-knowledge/taxonomy/entries/T-C2-03.md
+e0a3f02b20402cdef55e3f45665b5e5c4f9643ad623a19371e898a4d30413f7f  skill/study-design-knowledge/taxonomy/entries/T-C2-04.md
+6f06de552606c8c7ace7b2660661c4ed78470c373f8b46b0bd684a48aacc79da  skill/study-design-knowledge/taxonomy/entries/T-C2-05.md
+d1580ad9ca1eadf69f3c1af5b150ef30c84033a9f4eb9cf5d9e035768b1ff90e  skill/study-design-knowledge/taxonomy/entries/T-C2-06.md
+98d86e46da122ef0abfb501ddfad478bb34f75d2714c40e33250ba5c91016c6e  skill/study-design-knowledge/taxonomy/entries/T-C2-07.md
+964c6613dac11f21a7968266850db22b696b0cce63e354fc7b632bb539d1f358  skill/study-design-knowledge/taxonomy/entries/T-C2-08.md
+16f6b2acfd6f152f37793d6f9076b79284f779526bb9f18b97fa6f3227fa4527  skill/study-design-knowledge/taxonomy/entries/T-C3-01.md
+82252938758c7023e8bbfe7823bdd4cdaf1c58d6e5f24d5e5dbc5be5397b7067  skill/study-design-knowledge/taxonomy/entries/T-C3-02.md
+38dd3e2b1c8b2c614c2f8ae264245c04fd846d78d90cb95d7ef04a787c82d1a7  skill/study-design-knowledge/taxonomy/entries/T-C3-03.md
+7c8b9c2b2102e74ebb898389b0e4fd68bfd87a4c864067a4713236725fa7f48f  skill/study-design-knowledge/taxonomy/entries/T-C3-04.md
+4150fcc4caac4304a765eac18c798030da14f9b1f8e949a076e1b4613a3569c1  skill/study-design-knowledge/taxonomy/entries/T-C3-05.md
+7513e13b715599c8650936ba8c825d546769927aabc75f1ab859fcd0f4cf8d53  skill/study-design-knowledge/taxonomy/entries/T-C4-01.md
+b1d1e581be774b275ff6f2a605cf0e187666db917d7234926119979798e1e1ab  skill/study-design-knowledge/taxonomy/entries/T-C4-02.md
+bad5c900f2cdb70c6a954f8b87b3d060c65f1979101c6d53d7a3bd77d5a87c09  skill/study-design-knowledge/taxonomy/entries/T-C4-03.md
+07a0c3c1c6b4fd1e194fd6a7bb49321e8436ccf8d2ef7b40ee1eb866d219ee35  skill/study-design-knowledge/taxonomy/entries/T-C4-04.md
+653520143bbed107537db51962efe82b5703ffb825eba68db5b6ce2ea994109e  skill/study-design-knowledge/taxonomy/entries/T-C5-01.md
+11194d66b6eb16a49b4b83fbf20d6ced8fe829c397f2d94226c1904f4171ac2e  skill/study-design-knowledge/taxonomy/entries/T-C5-02.md
+cfb3710c0f7e319239791737c39a3571dbca94d28dac2a9c9d5c8852ea51bdd4  skill/study-design-knowledge/taxonomy/entries/T-C5-03.md
+5f9e2d5083fcb78642eec4fc0253bee418bba0da7397e88c4be386f27adaf717  skill/study-design-knowledge/taxonomy/entries/T-C5-04.md
+4474f6f002a44e86b04716ea4424c8d6734336bb8a6907755c68be000e9528b1  skill/study-design-knowledge/taxonomy/entries/T-C5-05.md
+8b7a62f2f683b543cf475f6030472ff91b071af2b28e019b3bf5c7493b14500d  skill/study-design-knowledge/taxonomy/entries/T-C5-06.md
+d35b6aca28f07ba47bf52a29615c2d91a3070db06008f21b1a743b54042e80b7  skill/study-design-knowledge/taxonomy/entries/T-C5-07.md
+30348ae34e98527a6115cb4f10969b0057253b3ddfd4797e1151915a44dd8785  skill/study-design-knowledge/taxonomy/entries/T-C5-08.md
+33accd99a95496579533f4afa78fa529968954c59a4d69ff9a311ce5a9e3088d  skill/study-design-knowledge/taxonomy/entries/T-C5-09.md
+37b24f5a07b30799d623abf7cb4d3f855ceb583cce34933b114cf20e5c4a5f40  skill/study-design-knowledge/taxonomy/entries/T-C5-10.md
+4d45fc427f7cf9767a605c7ee70ae83100708bce32dc90514d6c6453f99b6828  skill/study-design-knowledge/taxonomy/entries/T-C5-11.md
+454d8fc3aa51e8a01f59010123821c63ecb89af504224f5a7e63cf03d556a8c2  skill/study-design-knowledge/taxonomy/entries/T-C5-12.md
+ae6eaf321fa727021e7d20e6f1a69cbe0bdf283a107c167a5b51503cd4f44e1f  skill/study-design-knowledge/taxonomy/entries/T-C6-01.md
+c56e56fa6785f8af5aa3214925592032655292e9b5f5ab6c2714512429795d91  skill/study-design-knowledge/taxonomy/entries/T-C6-02.md
+45b91814378d6ac4e062b22560d8a314e56cfcbc02e0a1cd52339ee63b16d896  skill/study-design-knowledge/taxonomy/entries/T-C6-03.md
+8abe0301fbc0cc7ff0547627a9d29f04355b9f5189c0952ae4842f02735227e2  skill/study-design-knowledge/taxonomy/entries/T-C6-04.md
+ce5f8b2e687605a6eaab96363365ead7a9e950d7448978c882d6feaa502b3505  skill/study-design-knowledge/taxonomy/entries/T-C6-05.md
+73b174301fbd53c6938c29a76d271d2585fb0da06af594a145491bb2346783c0  skill/study-design-knowledge/taxonomy/entries/T-C6-06.md
+b7d1909a1ea1fe47ba5af4e1b939dbd89034b0679f188c59896dc7a168f60abf  skill/study-design-knowledge/taxonomy/entries/T-C7-01.md
+64f542d01afc613ab4333a6f5ece8b7a24116d21d76f4691ac7848dbd42e0b01  skill/study-design-knowledge/taxonomy/entries/T-C7-02.md
+31916ba73f7da5ea37479918f88f5c2cbd54d4bb30e448e6e8418927d66c5049  skill/study-design-knowledge/taxonomy/entries/T-C7-03.md
+b4a39ae2118d1719caaa3492fde42c6ea043b05c16cc34516434e4b7eade1daa  skill/study-design-knowledge/taxonomy/index.md
+13a2875db24ee7817ead53cb183ce306cb56a1eec0a4b8b4d9684558f485eb34  taxonomy/changelog.md
+cb901d262738692f1f36fe645e1b92d762d6ac8c4464291283c1884c7a145498  taxonomy/entries/T-C1-01.md
+ab0b45c9dc001fff879632327fb823609cc8823b3c6d215e6b2d069641c7a4ff  taxonomy/entries/T-C1-02.md
+f28b12c5331e36167068b31fa0683e446c1c1355161076c0f3330bd0bf90eacc  taxonomy/entries/T-C1-03.md
+2a699a3c023bcb67ad628d171bccbdb956391d626da01ec90f74b23dcd9c2d59  taxonomy/entries/T-C1-04.md
+885925db9fc755c465887f39f699fafc3dd429850a81dbb614c150c403d06982  taxonomy/entries/T-C1-05.md
+5a4709fd0d043dc2ab4cca3abcf923935255a6a33ce23f7cef84991832872103  taxonomy/entries/T-C2-01.md
+d793f52339fa0dae8685fa6dbc9a6a35d92d60bb9117dd931e09499a4be283a5  taxonomy/entries/T-C2-02.md
+7c43e2a3f52445d310668983d9ed0ce3b552fd42f127214233f9e283577ea12e  taxonomy/entries/T-C2-03.md
+e0a3f02b20402cdef55e3f45665b5e5c4f9643ad623a19371e898a4d30413f7f  taxonomy/entries/T-C2-04.md
+6f06de552606c8c7ace7b2660661c4ed78470c373f8b46b0bd684a48aacc79da  taxonomy/entries/T-C2-05.md
+d1580ad9ca1eadf69f3c1af5b150ef30c84033a9f4eb9cf5d9e035768b1ff90e  taxonomy/entries/T-C2-06.md
+98d86e46da122ef0abfb501ddfad478bb34f75d2714c40e33250ba5c91016c6e  taxonomy/entries/T-C2-07.md
+964c6613dac11f21a7968266850db22b696b0cce63e354fc7b632bb539d1f358  taxonomy/entries/T-C2-08.md
+16f6b2acfd6f152f37793d6f9076b79284f779526bb9f18b97fa6f3227fa4527  taxonomy/entries/T-C3-01.md
+82252938758c7023e8bbfe7823bdd4cdaf1c58d6e5f24d5e5dbc5be5397b7067  taxonomy/entries/T-C3-02.md
+38dd3e2b1c8b2c614c2f8ae264245c04fd846d78d90cb95d7ef04a787c82d1a7  taxonomy/entries/T-C3-03.md
+7c8b9c2b2102e74ebb898389b0e4fd68bfd87a4c864067a4713236725fa7f48f  taxonomy/entries/T-C3-04.md
+4150fcc4caac4304a765eac18c798030da14f9b1f8e949a076e1b4613a3569c1  taxonomy/entries/T-C3-05.md
+7513e13b715599c8650936ba8c825d546769927aabc75f1ab859fcd0f4cf8d53  taxonomy/entries/T-C4-01.md
+b1d1e581be774b275ff6f2a605cf0e187666db917d7234926119979798e1e1ab  taxonomy/entries/T-C4-02.md
+bad5c900f2cdb70c6a954f8b87b3d060c65f1979101c6d53d7a3bd77d5a87c09  taxonomy/entries/T-C4-03.md
+07a0c3c1c6b4fd1e194fd6a7bb49321e8436ccf8d2ef7b40ee1eb866d219ee35  taxonomy/entries/T-C4-04.md
+653520143bbed107537db51962efe82b5703ffb825eba68db5b6ce2ea994109e  taxonomy/entries/T-C5-01.md
+11194d66b6eb16a49b4b83fbf20d6ced8fe829c397f2d94226c1904f4171ac2e  taxonomy/entries/T-C5-02.md
+cfb3710c0f7e319239791737c39a3571dbca94d28dac2a9c9d5c8852ea51bdd4  taxonomy/entries/T-C5-03.md
+5f9e2d5083fcb78642eec4fc0253bee418bba0da7397e88c4be386f27adaf717  taxonomy/entries/T-C5-04.md
+4474f6f002a44e86b04716ea4424c8d6734336bb8a6907755c68be000e9528b1  taxonomy/entries/T-C5-05.md
+8b7a62f2f683b543cf475f6030472ff91b071af2b28e019b3bf5c7493b14500d  taxonomy/entries/T-C5-06.md
+d35b6aca28f07ba47bf52a29615c2d91a3070db06008f21b1a743b54042e80b7  taxonomy/entries/T-C5-07.md
+30348ae34e98527a6115cb4f10969b0057253b3ddfd4797e1151915a44dd8785  taxonomy/entries/T-C5-08.md
+33accd99a95496579533f4afa78fa529968954c59a4d69ff9a311ce5a9e3088d  taxonomy/entries/T-C5-09.md
+37b24f5a07b30799d623abf7cb4d3f855ceb583cce34933b114cf20e5c4a5f40  taxonomy/entries/T-C5-10.md
+4d45fc427f7cf9767a605c7ee70ae83100708bce32dc90514d6c6453f99b6828  taxonomy/entries/T-C5-11.md
+454d8fc3aa51e8a01f59010123821c63ecb89af504224f5a7e63cf03d556a8c2  taxonomy/entries/T-C5-12.md
+ae6eaf321fa727021e7d20e6f1a69cbe0bdf283a107c167a5b51503cd4f44e1f  taxonomy/entries/T-C6-01.md
+c56e56fa6785f8af5aa3214925592032655292e9b5f5ab6c2714512429795d91  taxonomy/entries/T-C6-02.md
+45b91814378d6ac4e062b22560d8a314e56cfcbc02e0a1cd52339ee63b16d896  taxonomy/entries/T-C6-03.md
+8abe0301fbc0cc7ff0547627a9d29f04355b9f5189c0952ae4842f02735227e2  taxonomy/entries/T-C6-04.md
+ce5f8b2e687605a6eaab96363365ead7a9e950d7448978c882d6feaa502b3505  taxonomy/entries/T-C6-05.md
+73b174301fbd53c6938c29a76d271d2585fb0da06af594a145491bb2346783c0  taxonomy/entries/T-C6-06.md
+b7d1909a1ea1fe47ba5af4e1b939dbd89034b0679f188c59896dc7a168f60abf  taxonomy/entries/T-C7-01.md
+64f542d01afc613ab4333a6f5ece8b7a24116d21d76f4691ac7848dbd42e0b01  taxonomy/entries/T-C7-02.md
+31916ba73f7da5ea37479918f88f5c2cbd54d4bb30e448e6e8418927d66c5049  taxonomy/entries/T-C7-03.md
+b4a39ae2118d1719caaa3492fde42c6ea043b05c16cc34516434e4b7eade1daa  taxonomy/index.md
+89c58467d6ebd8d8546f3be3c8883c2ec850557395ac5eeecb80e0f6aadf62d5  taxonomy/merge_usage.csv
+82338950d731d015c503c2ddbd0c5bf9dbb029a67b40d76fcfa9e1cdd841b4a9  taxonomy/reporting-gaps.md
+164fba41776e3612f9da99ee615fc0e4cdf50f33c9c637b359d1d10e4e237530  taxonomy/snapshots/after_P01.md
+91e48ef58d0e76a1308595244a93360740bf8bf302f7b0cfede44284b11d58cd  taxonomy/snapshots/after_P02.md
+3b1265c039b2ee51a8a304a3249c116c3d186dbab048cd113a9aa90f2ab45054  taxonomy/snapshots/after_P03.md
+56daead44661c1b52b14ddef1578d1cb95428dfc86460d1c432f3325e9921f72  taxonomy/snapshots/after_P04.md
+7e16993e721acff99267a61ba5e6d580c6bfff4f7e05474f3bc2f6577e3964b2  taxonomy/snapshots/after_P05.md
+0459039c330121a65009f71043985048dd73dd398159725a0033e5b8a15af9da  taxonomy/snapshots/after_P06.md
+ec845b5ce0b27cc0f49cd5e6e259433f567516fa533e7822ccf710d7876e73f7  taxonomy/snapshots/after_P07.md
+1eb2df2e969fe3a611fb380293e277d00c921557b1062129bc9787ae9edc1797  taxonomy/snapshots/after_P08.md
+1eb2df2e969fe3a611fb380293e277d00c921557b1062129bc9787ae9edc1797  taxonomy/taxonomy.md
+```

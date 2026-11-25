@@ -1,1 +1,1 @@
-Taxonomy built from extractions/. Freeze with git tag taxonomy-frozen before opening the holdout papers.
+Taxonomy of design decisions built from extractions/ (P01–P08). Start with index.md. Frozen: see FROZEN.md. Merge-by-merge versions in snapshots/, token use per merge in merge_usage.csv, changes in changelog.md.

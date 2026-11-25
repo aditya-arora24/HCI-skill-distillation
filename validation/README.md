@@ -1,1 +1,1 @@
-Briefs, runs and scores for the two holdout papers. Created only after the taxonomy is frozen.
+Validation on the two holdout papers: briefs, task prompt, rubric, 12 design runs (runs/), blinded packets and scores (blind/), results in results.md.
