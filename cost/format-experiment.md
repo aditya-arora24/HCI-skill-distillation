@@ -42,7 +42,7 @@ What the helpers actually used, in total tokens: P01 PDF 138,000, the three text
 
 ## Repeat runs: does PDF really give more detail?
 
-The first comparison had one run per format, and the PDF run had the most rows. To test this, P01 was extracted two more times in each format (12 runs in total, 3 per format). Detail was then measured by content, not row count: a list of 42 key facts was taken from Aditya's check-in 1 evidence record (`format-test/scoring/keyfacts.md`), and a separate scorer checked each extraction for each fact (Yes = 1, Partial = 0.5, No = 0). The 12 extractions were relabelled X01–X12 in a random order, so the scorers did not know which format they were scoring (key in `format-test/scoring/key.json`).
+The first comparison had one run per format, and the PDF run had the most rows. To test this, P01 was extracted two more times in each format (12 runs in total, 3 per format). Detail was then measured by content, not row count: a list of 42 key facts was taken from Aditya's check-in 1 evidence record (`extractions/format-test/scoring/keyfacts.md`), and a separate scorer checked each extraction for each fact (Yes = 1, Partial = 0.5, No = 0). The 12 extractions were relabelled X01–X12 in a random order, so the scorers did not know which format they were scoring (key in `extractions/format-test/scoring/key.json`).
 
 | Format | Rows (runs 1, 2, 3) | Key facts found, of 42 (runs 1, 2, 3) | Mean |
 | --- | --- | --- | --- |

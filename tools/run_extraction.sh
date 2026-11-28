@@ -1,6 +1,9 @@
 #!/bin/bash
 # Runs one extraction with Claude Code in a clean, empty folder (only the PDF and the prompt),
 # so the agent cannot see the rest of the repository (earlier evidence records, holdout papers).
+# Not used in the end: the Claude Code login available was not one to bill this project to, so the
+# extractions were run by Claude helpers in claude.ai instead (see cost/summary.md). Kept as a working
+# script for running the same step with Claude Code or the API later.
 # Usage: ./tools/run_extraction.sh P01 [model]     e.g. ./tools/run_extraction.sh P01 opus
 # Output: extractions/raw/P01_raw.md (unedited), cost/runs/P01_usage.json (tokens, cost, model, time)
 cd "$(dirname "$0")/.." || exit 1

@@ -16,7 +16,10 @@ get() {
 }
 
 mkdir -p papers/extraction papers/holdout
-[ -f papers/extraction/P01_schemmer2023.pdf ] || cp 1-paper/paper.pdf papers/extraction/P01_schemmer2023.pdf
+if [ ! -f papers/extraction/P01_schemmer2023.pdf ] && [ -f 1-paper/paper.pdf ]; then
+  cp 1-paper/paper.pdf papers/extraction/P01_schemmer2023.pdf
+fi
+get papers/extraction/P01_schemmer2023.pdf https://arxiv.org/pdf/2302.02187v3
 get papers/extraction/P02_zhang2020.pdf       https://arxiv.org/pdf/2001.02114
 get papers/extraction/P03_bucinca2021.pdf     https://arxiv.org/pdf/2102.09692
 get papers/extraction/P04_bansal2021.pdf      https://arxiv.org/pdf/2006.14779

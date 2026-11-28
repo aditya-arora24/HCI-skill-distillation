@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Estimate API token usage and cost for one extraction run done in the ChatGPT interface.
 
+Not used in the end: the extractions were run by Claude helpers instead (see cost/summary.md).
+
 ChatGPT does not show token counts, so this counts the tokens of what was sent (prompt + paper text)
 and what came back (raw output), and prices them at the API rate for the same model.
 
@@ -60,6 +62,7 @@ result = {
                     "any caching discount"],
 }
 out = root / f"cost/estimates/{a.paper}{'_alt' if a.paper_text else ''}.json"
+out.parent.mkdir(parents=True, exist_ok=True)
 json.dump(result, open(out, "w", encoding="utf-8"), indent=2)
 print(f"{a.paper}: prompt {t_prompt}, paper {t_paper}, output {t_out} tokens; "
       f"input over {turns} turn(s) {round(total_input)}; estimated cost ${cost:.4f}  ({method})")

@@ -47,3 +47,14 @@ From Claude, labelled "Added" or "General practice" in the skill: the expected-c
 - 24 Nov: independent verification of all eight extractions by fresh Claude helpers (PDF and extraction only): 985 rows, 953 correct, 28 minor, 4 wrong, 0 unverifiable. Corrected copies `extractions/P01.md`–`P08.md` (four wrong rows fixed, full log appended); reports in `extractions/verification/`. None of the wrong facts appears in the taxonomy.
 - 24 Nov: input-format experiment on P01 and P02 (PDF, plain text, Markdown from PDF, arXiv HTML): six extractions by fresh helpers, each independently verified. Results in `cost/format-experiment.md`.
 - 24 Nov: repeat runs for the format experiment: 8 more P01 extractions (3 per format in total), scored blind against 42 key facts from Aditya's evidence record. No difference between formats (38.2–38.8 of 42). Added to `cost/format-experiment.md`.
+
+## 28 November 2026: review before making the repository public (Claude)
+
+- Checked the full git history: no paper PDFs, full texts, API keys or tokens were ever committed.
+- Added `.env` to `.gitignore` for the API key.
+- Removed a reference to a company account from `check-in-2/explained.md` and rewrote the git history so the old wording and the laptop-based commit email do not appear in any commit.
+- Holdout draw: rerunning it shows the draw returns `salimzadeh2024dealing`, `chen2023understanding` in that order; the V01/V02 labels were given alphabetically. `papers/README.md` now says so. The two papers selected are unchanged.
+- Replaced the promised `taxonomy-frozen` git tag (never created) with references to the hashes in `taxonomy/FROZEN.md`.
+- Added `tools/draw_holdout.py`, `tools/check_frozen.sh` and `tools/score_summary.py`; all three reproduce the recorded results (same two papers, 101 files unchanged, every number in `validation/results.md`).
+- Fixed `tools/download_papers.sh` (P01 now downloads if the local copy is missing), `tools/estimate_tokens.py` (created its output folder), wrong paths in `cost/format-experiment.md`; marked unused scripts as unused.
+- Rewrote `README.md` with a "How the system works" section; added `tools/README.md`, `6-critical-thinking/README.md` (source and licence of the copied skill), updated `cost/README.md`.

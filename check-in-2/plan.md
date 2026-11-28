@@ -46,7 +46,7 @@ See `papers/README.md` and `papers/corpus.csv`.
 - [ ] Build the taxonomy: categories, definitions, entries with evidence (paper and page), applicability conditions, contradictions, relationships between categories
 - [ ] Record how the categories changed from the starting five
 - [ ] Store the taxonomy as structured files (one entry per item) plus a short skill telling the agent how to look up and cite entries
-- [ ] Freeze: commit and `git tag taxonomy-frozen`
+- [x] Freeze: recorded with SHA-256 hashes in `taxonomy/FROZEN.md` instead of a git tag (check with `./tools/check_frozen.sh`)
 - [ ] Only now open V01 and V02; write each brief from the abstract and introduction only
 - [ ] Validation runs: baseline and knowledge-assisted, 3 runs each per paper (12 runs), fresh sessions, same model and settings; save outputs under random labels
 

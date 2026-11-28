@@ -11,14 +11,14 @@ Ten papers: eight for extraction, two held out for validation. Full list with li
 - Pool: bibliography papers on AI-assisted decision making with an empirical user study, published 2023 or later (recent papers are less likely to be memorised by the model). Wang & Yin (2021) was considered and left out because it is older.
 - Pool, sorted by BibTeX key: `chen2023understanding`, `he2023stated`, `salimzadeh2023missing`, `salimzadeh2024dealing`
 - Draw: Python 3.13, `random.Random(20261123).sample(pool, 2)`
-- Result: `chen2023understanding` (V01), `salimzadeh2024dealing` (V02)
+- Result: the draw returns `salimzadeh2024dealing` and `chen2023understanding` (in that order). They were labelled in alphabetical order of BibTeX key: `chen2023understanding` (V01), `salimzadeh2024dealing` (V02). (Corrected 28 November 2026: an earlier version of this line did not say how the labels were assigned. The two papers selected are unchanged.)
 - Drawn on 23 November 2026, before any extraction. Only titles and venues were looked at when building the pool.
 
-Anyone can rerun the draw with the same seed and get the same two papers.
+Anyone can rerun the draw with `python3 tools/draw_holdout.py` and get the same two papers.
 
 ## Holdout rules
 
-Until the taxonomy is frozen (git tag `taxonomy-frozen`):
+Until the taxonomy is frozen (recorded with file hashes in `taxonomy/FROZEN.md`):
 
 - Do not open `papers/holdout/` or read the holdout papers.
 - Do not include them in any prompt, note or extraction.
